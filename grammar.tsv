@@ -1,0 +1,3472 @@
+# walon grammar data (rifondou spelling). Tab-separated. Lines starting with # are comments.
+# Sources: rifondou tables (Wiktionary "tchanter"; Li Rantoele, Sicole di Bive: "fini"),
+# L. Léonard, One saye di creûjète di nosse patwès (1952, Namur) — paradigms converted to rifondou.
+# L. Hendschel, Li Croejhete Walone: contribution à une grammaire de la langue wallonne (2001, GNU FDL;
+#   online edition "Grammaire wallonne en ligne", croejhete.walon.org):
+#   reference endings (imperfect/conditional -ins -int, -î verbs -îve), subjunctive (1sg forms of
+#   irregular verbs: seuye, åye, våye, fwaixhe, pôye, sepe, voeye, vénxhe ...), passé simple of esse/aveur.
+# Forms marked in notes as approximate should be checked by a Walloon speaker.
+#
+# VERB  lemma  english-base  class  present(6)  imperfect(6)  future(6)  conditional(6)  past-participle  gerund
+#   optional extra columns: subjunctive(6)  passé-simple(6)
+#   class: er | î | i | e | irr     (regular classes may leave the tables empty: they are generated)
+#   persons: dji, ti, i/ele, nos, vos, i(pl)
+VERB	esse	be	irr	so,es,est,estans,estoz,sont	esteu,esteus,esteut,estins|esténs,estîz,estint|estént	serè,serès,serè,serans,seroz,seront	sereu,sereus,sereut,serins|seréns,serîz,serint|serént	stî|sti	estant	seuye,seuyes,seuye,seuyanxhe,seuyoxhe,seuyèxhe	esta,estas,esta,estîs,estîz,estît
+VERB	aveur	have	irr	a,as,a,avans,avoz,ont	aveu,aveus,aveut,avins|avéns,avîz,avint|avént	årè,årès,årè,årans,åroz,åront	åreu,åreus,åreut,årins|åréns,årîz,årint|årént	yeu|avu	avant	åye,åyes,åye,åyanxhe,åyoxhe,åyèxhe	ava,avas,ava,avîs,avîz,avît
+VERB	awè	have	irr	a,as,a,avans,avoz,ont	aveu,aveus,aveut,avins|avéns,avîz,avint|avént	årè,årès,årè,årans,åroz,åront	åreu,åreus,åreut,årins|åréns,årîz,årint|årént	yeu|avu	avant	åye,åyes,åye,åyanxhe,åyoxhe,åyèxhe	ava,avas,ava,avîs,avîz,avît
+VERB	aler	go	irr	va,vas,va,alans,alez,vont	aléve,aléves,aléve,alins|aléns,alîz,alint|alént	irè,irès,irè,irans,iroz,iront	ireu,ireus,ireut,irins|iréns,irîz,irint|irént	stî	alant	våye,våyes,våye,våyanxhe,våyoxhe,våyèxhe
+VERB	fé	do	irr	fwai,fwais,fwait,fjhans,fjhoz,fjhèt	fjheu,fjheus,fjheut,fjhins|fjhéns,fjhîz,fjhint|fjhént	frè,frès,frè,frans,froz,front	freu,freus,freut,frins|fréns,frîz,frint|frént	fwait	fjhant	fwaixhe,fwaixhes,fwaixhe,fwaixhanxhe,fwaixhoxhe,fwaixhèxhe
+VERB	dire	say	irr	di,dis,dit,djhans,djhoz,djhèt	djheu,djheus,djheut,djhins|djhéns,djhîz,djhint|djhént	dirè,dirès,dirè,dirans,diroz,diront	direu,direus,direut,dirins|diréns,dirîz,dirint|dirént	dit	djhant	dîxhe,dîxhes,dîxhe,dîxhanxhe,dîxhoxhe,dîxhèxhe
+VERB	vey	see	irr	voe,voes,voet,veyans,veyoz|voeyoz,voeyèt	veyeu,veyeus,veyeut,veyins|veyéns,veyîz,veyint|veyént	veyrè,veyrès,veyrè,veyrans,veyroz,veyront	veyreu,veyreus,veyreut,veyrins|veyréns,veyrîz,veyrint|veyrént	veyou|voeyou	veyant	voeye,voeyes,voeye,voeyanxhe,voeyoxhe,voeyèxhe
+VERB	vir	see	irr	voe,voes,voet,veyans,veyoz|voeyoz,voeyèt	veyeu,veyeus,veyeut,veyins|veyéns,veyîz,veyint|veyént	veyrè,veyrès,veyrè,veyrans,veyroz,veyront	veyreu,veyreus,veyreut,veyrins|veyréns,veyrîz,veyrint|veyrént	veyou|voeyou	veyant	voeye,voeyes,voeye,voeyanxhe,voeyoxhe,voeyèxhe
+VERB	poleur	can	irr	pou,pous,pout,polans,ploz|poloz,polèt	poleu,poleus,poleut,polins|poléns,polîz,polint|polént	pôrè|porè,pôrès|porès,pôrè|porè,pôrans|porans,pôroz|poroz,pôront|poront	pôreu|poreu,pôreus|poreus,pôreut|poreut,pôrins|porins|pôréns|poréns,pôrîz|porîz,pôrint|porint|pôrént|porént	polou|peu	polant	pôye,pôyes,pôye,pôyanxhe,pôyoxhe,pôyèxhe
+VERB	voleur	want	irr	vou,vous,vout,volans,voloz|vloz,volèt	voleu,voleus,voleut,volins|voléns,volîz,volint|volént	vôrè,vôrès,vôrè,vôrans,vôroz,vôront	vôreu,vôreus,vôreut,vôrins|vôréns,vôrîz,vôrint|vôrént	volou|volu	volant	vôye,vôyes,vôye,vôyanxhe,vôyoxhe,vôyèxhe
+VERB	sawè	know	irr	sai,sais,sait,savans,savoz,savèt	saveu,saveus,saveut,savins|savéns,savîz,savint|savént	sårè,sårès,sårè,sårans,såroz,såront	såreu,såreus,såreut,sårins|såréns,sårîz,sårint|sårént	savou|sepou	savant	sepe,sepes,sepe,sepanxhe,sepoxhe,sepèxhe
+VERB	saveur	know	irr	sai,sais,sait,savans,savoz,savèt	saveu,saveus,saveut,savins|savéns,savîz,savint|savént	sårè,sårès,sårè,sårans,såroz,såront	såreu,såreus,såreut,sårins|såréns,sårîz,sårint|sårént	savou|sepou	savant	sepe,sepes,sepe,sepanxhe,sepoxhe,sepèxhe
+VERB	prinde	take	irr	prind,prinds,prind,prindans,prindoz,prindèt	prindeu,prindeus,prindeut,prindins|prindéns,prindîz,prindint|prindént	prindrè,prindrès,prindrè,prindrans,prindroz,prindront	prindreu,prindreus,prindreut,prindrins|prindréns,prindrîz,prindrint|prindrént	pris|prins	prindant	prinxhe,prinxhes,prinxhe,prinxhanxhe,prinxhoxhe,prinxhèxhe
+VERB	comprinde	understand	irr	comprind,comprinds,comprind,comprindans,comprindoz,comprindèt	comprindeu,comprindeus,comprindeut,comprindins|comprindéns,comprindîz,comprindint|comprindént	comprindrè,comprindrès,comprindrè,comprindrans,comprindroz,comprindront	comprindreu,comprindreus,comprindreut,comprindrins|comprindréns,comprindrîz,comprindrint|comprindrént	compris|comprins	comprindant	comprinxhe,comprinxhes,comprinxhe,comprinxhanxhe,comprinxhoxhe,comprinxhèxhe
+VERB	vini	come	irr	vén,vins,vént,vnans,vnoz,vnèt	vneu,vneus,vneut,vnins|vnéns,vnîz,vnint|vnént	vénrè,vénrès,vénrè,vénrans,vénroz,vénront	vénreu,vénreus,vénreut,vénrins|vénréns,vénrîz,vénrint|vénrént	vnou	vnant	vénxhe,vénxhes,vénxhe,vénxhanxhe,vénxhoxhe,vénxhèxhe
+VERB	rivni	come back	irr	rivén,rivins,rivént,rivnans,rivnoz,rivnèt	rivneu,rivneus,rivneut,rivnins|rivnéns,rivnîz,rivnint|rivnént	rivénrè,rivénrès,rivénrè,rivénrans,rivénroz,rivénront	rivénreu,rivénreus,rivénreut,rivénrins|rivénréns,rivénrîz,rivénrint|rivénrént	rivnou	rivnant	rivénxhe,rivénxhes,rivénxhe,rivénxhanxhe,rivénxhoxhe,rivénxhèxhe
+VERB	mete	put	irr	met|mete,mets|metes,met|mete,metans,metoz,metèt	meteu,meteus,meteut,metins|meténs,metîz,metint|metént	metrè,metrès,metrè,metrans,metroz,metront	metreu,metreus,metreut,metrins|metréns,metrîz,metrint|metrént	metou	metant	mete,metes,mete,metanxhe,metoxhe,metèxhe
+VERB	boere	drink	irr	boe,boes,boet,boevans,boevoz,boevèt	boeveu,boeveus,boeveut,boevins|boevéns,boevîz,boevint|boevént	boerè,boerès,boerè,boerans,boeroz,boeront	boereu,boereus,boereut,boerins|boeréns,boerîz,boerint|boerént	bu|boevou	boevant	boeve,boeves,boeve,boevanxhe,boevoxhe,boevèxhe
+VERB	scrire	write	irr	scri,scris,scrit,scrijhans,scrijhoz,scrijhèt	scrijheu,scrijheus,scrijheut,scrijhins|scrijhéns,scrijhîz,scrijhint|scrijhént	scrirè,scrirès,scrirè,scrirans,scriroz,scriront	scrireu,scrireus,scrireut,scririns|scriréns,scrirîz,scrirint|scrirént	scrît	scrijhant	scrijhe,scrijhes,scrijhe,scrijhanxhe,scrijhoxhe,scrijhèxhe
+VERB	lére	read	irr	lé,lés,lét,lijhans,lijhoz,lijhèt	lijheu,lijheus,lijheut,lijhins|lijhéns,lijhîz,lijhint|lijhént	lérè,lérès,lérè,lérans,léroz,léront	léreu,léreus,léreut,lérins|léréns,lérîz,lérint|lérént	lé|léjhou	lijhant	léxhe,léxhes,léxhe,léxhanxhe,léxhoxhe,léxhèxhe
+VERB	doirmi	sleep	irr	doime,doimes,doime,doirmans,doirmoz,doirmèt	doirmeu,doirmeus,doirmeut,doirmins|doirméns,doirmîz,doirmint|doirmént	doirmrè,doirmrès,doirmrè,doirmrans,doirmroz,doirmront	doirmreu,doirmreus,doirmreut,doirmrins|doirmréns,doirmrîz,doirmrint|doirmrént	doirmou	doirmant	doime,doimes,doime,doimanxhe,doimoxhe,doimèxhe
+VERB	kinoxhe	know	irr	kinoxhe,kinoxhes,kinoxhe,kinoxhans,kinoxhoz,kinoxhèt	kinoxheu,kinoxheus,kinoxheut,kinoxhins|kinoxhéns,kinoxhîz,kinoxhint|kinoxhént	kinoxhrè,kinoxhrès,kinoxhrè,kinoxhrans,kinoxhroz,kinoxhront	kinoxhreu,kinoxhreus,kinoxhreut,kinoxhrins|kinoxhréns,kinoxhrîz,kinoxhrint|kinoxhrént	kinoxhou	kinoxhant	kinoxhe,kinoxhes,kinoxhe,kinoxhanxhe,kinoxhoxhe,kinoxhèxhe
+VERB	mori	die	irr	moûr,moûrs,moûrt,morans,moroz,morèt|moûrnut	moreu,moreus,moreut,morins|moréns,morîz,morint|morént	moûrrè,moûrrès,moûrrè,moûrrans,moûrroz,moûrront	moûrreu,moûrreus,moûrreut,moûrrins|moûrréns,moûrrîz,moûrrint|moûrrént	morou|moru	morant	moûre,moûres,moûre,moûranxhe,moûroxhe,moûrèxhe
+VERB	dimani	stay	irr	dimeure,dimeures,dimeure,dimanans,dimanoz,dimanèt	dimaneu,dimaneus,dimaneut,dimanins|dimanéns,dimanîz,dimanint|dimanént	dimanrè,dimanrès,dimanrè,dimanrans,dimanroz,dimanront	dimanreu,dimanreus,dimanreut,dimanrins|dimanréns,dimanrîz,dimanrint|dimanrént	dimanou	dimanant
+VERB	diner	give	irr	dene,denes,dene,dnans|dinans,dinez|dnez,denèt	dnéve|dinéve,dnéves|dinéves,dnéve|dinéve,dnins|dinins,dnîz|dinîz,dnint|dinint	denrè,denrès,denrè,denrans,denroz,denront	denreu,denreus,denreut,denrins,denrîz,denrint	diné|dné	dinant	dene,denes,dene,dnanxhe,dnoxhe,dnèxhe
+VERB	drovi	open	irr	drouve,drouves,drouve,drovans,drovoz,drovèt	droveu,droveus,droveut,drovins,drovîz,drovint	drouvrè,drouvrès,drouvrè,drouvrans,drouvroz,drouvront	drouvreu,drouvreus,drouvreut,drouvrins,drouvrîz,drouvrint	drovou|drovu	drovant	drouve,drouves,drouve,drovanxhe,drovoxhe,drovèxhe
+#
+# FUNC  walloon  english  role       (Walloon -> English; role: subj1..subj6, obj, neg, art, prep, conj, adv, det, q)
+FUNC	dji	I	subj1
+FUNC	dj'	I	subj1
+FUNC	ti	you	subj2
+FUNC	t'	you	subj2
+FUNC	i	he	subj3
+FUNC	il	he	subj3
+FUNC	ele	she	subj3f
+FUNC	elle	she	subj3f
+FUNC	el	she	subj3f
+FUNC	nos	we	subj4
+FUNC	vos	you	subj5
+FUNC	vs	you	obj5
+FUNC	on	one	subj3o
+FUNC	m'	me	obj1
+FUNC	mi	me	obj1
+FUNC	nn'	of it	obj
+FUNC	lyi	him	obj3i
+FUNC	les	them	obj6
+FUNC	l'	it	obj3
+FUNC	n'	not	neg
+FUNC	nén	not	neg2
+FUNC	nin	not	neg2
+FUNC	pus	no longer	neg2
+FUNC	måy	never	neg2
+FUNC	rén	nothing	neg2
+FUNC	li	the	art
+FUNC	do	of the	art
+FUNC	del	of the	art
+FUNC	des	some	art
+FUNC	å	to the	art
+FUNC	al	to the	art
+FUNC	ås	to the	art
+FUNC	ene	a	art
+FUNC	a	to	prep
+FUNC	di	of	prep
+FUNC	d'	of	prep
+FUNC	dins	in	prep
+FUNC	e	in	prep
+FUNC	avou	with	prep
+FUNC	po	for	prep
+FUNC	so	on	prep
+FUNC	sins	without	prep
+FUNC	dizo	under	prep
+FUNC	et	and	conj
+FUNC	mins	but	conj
+FUNC	paski	because	conj
+FUNC	si	if	conj
+FUNC	cwand	when	conj
+FUNC	ki	that	conj
+FUNC	k'	that	conj
+FUNC	mi	my	det1
+FUNC	ti	your	det2
+FUNC	si	his	det3
+FUNC	nosse	our	det4
+FUNC	vosse	your	det5
+FUNC	leu	their	det6
+FUNC	mes	my	det1
+FUNC	tes	your	det2
+FUNC	ses	his	det3
+FUNC	leus	their	det6
+FUNC	ci	this	det
+FUNC	cist	this	det
+FUNC	cisse	this	det
+FUNC	ces	these	det
+FUNC	voltî	gladly	adv
+FUNC	todi	always	adv
+FUNC	co	again	adv
+FUNC	ossu	also	adv
+FUNC	asteure	now	adv
+FUNC	ouy	today	adv
+FUNC	dimwin	tomorrow	adv
+FUNC	bén	well	adv
+FUNC	bråmint	a lot	adv
+FUNC	chal	here	adv
+FUNC	wice	where	q
+FUNC	cwè	what	q
+FUNC	comint	how	q
+FUNC	poccwè	why	q
+FUNC	pocwè	why	q
+#
+# ENFUNC  english  walloon      (English -> Walloon, used by the generator; articles and pronouns are handled in code)
+ENFUNC	and	et
+ENFUNC	but	mins
+ENFUNC	or	u
+ENFUNC	because	paski
+ENFUNC	if	si
+ENFUNC	when	cwand
+ENFUNC	that	ki
+ENFUNC	in	dins
+ENFUNC	into	dins
+ENFUNC	with	avou
+ENFUNC	without	sins
+ENFUNC	for	po
+ENFUNC	on	so
+ENFUNC	under	dizo
+ENFUNC	near	dilé
+ENFUNC	after	après
+ENFUNC	before	divant
+ENFUNC	very	foirt
+ENFUNC	also	ossu
+ENFUNC	too	ossu
+ENFUNC	here	chal
+ENFUNC	there	la
+ENFUNC	now	asteure
+ENFUNC	today	ouy
+ENFUNC	tomorrow	dimwin
+ENFUNC	yesterday	ayir
+ENFUNC	always	todi
+ENFUNC	again	co
+ENFUNC	well	bén
+ENFUNC	much	bråmint
+ENFUNC	lot	bråmint
+ENFUNC	gladly	voltî
+ENFUNC	yes	oyi
+ENFUNC	no	nonna
+ENFUNC	please	s' i vs plait
+ENFUNC	where	wice
+ENFUNC	what	cwè
+ENFUNC	how	comint
+ENFUNC	why	pocwè
+ENFUNC	who	kî
+#
+# IDIOM  walloon-verb-lemma + words  english       (from Léonard's "locutions verbales", converted to rifondou)
+IDIOM	vey voltî	love
+IDIOM	vir voltî	love
+IDIOM	awè fwin	be hungry
+IDIOM	aveur fwin	be hungry
+IDIOM	awè soe	be thirsty
+IDIOM	aveur soe	be thirsty
+IDIOM	awè peu	be afraid
+IDIOM	aveur peu	be afraid
+IDIOM	awè må	be in pain
+IDIOM	aveur må	be in pain
+IDIOM	awè frèd	be cold
+IDIOM	aveur frèd	be cold
+IDIOM	awè tchôd	be hot
+IDIOM	aveur tchôd	be hot
+IDIOM	awè dandjî	need
+IDIOM	aveur dandjî	need
+IDIOM	awè l' air	seem
+IDIOM	diner on côp d' mwin	help
+IDIOM	fé ene saqwè	do something
+IDIOM	fé bea	be fine weather
+IDIOM	fé tchôd	be hot weather
+IDIOM	fé frèd	be cold weather
+IDIOM	fé noer	be dark
+IDIOM	dire bondjoû	say hello
+IDIOM	prinde plaijhi	enjoy oneself
+IDIOM	prinde pårt	take part
+IDIOM	vini å monde	be born
+IDIOM	piede coradje	lose heart
+IDIOM	piede li tiesse	panic
+IDIOM	mete li tåve	lay the table
+IDIOM	mete li feu	light the fire
+IDIOM	vey clér	see clearly
+IDIOM	vey dobe	be drunk
+IDIOM	pinser må	think badly
+IDIOM	esse tchén	be stingy
+IDIOM	esse so pîds	be back on one's feet
+#
+# ENIRR  past  past-participle  base      (English irregular verbs, for both directions)
+ENIRR	died	died	die
+ENIRR	was	been	be
+ENIRR	were	been	be
+ENIRR	had	had	have
+ENIRR	went	gone	go
+ENIRR	did	done	do
+ENIRR	made	made	make
+ENIRR	said	said	say
+ENIRR	saw	seen	see
+ENIRR	could	been able	can
+ENIRR	wanted	wanted	want
+ENIRR	knew	known	know
+ENIRR	took	taken	take
+ENIRR	came	come	come
+ENIRR	put	put	put
+ENIRR	ate	eaten	eat
+ENIRR	drank	drunk	drink
+ENIRR	slept	slept	sleep
+ENIRR	spoke	spoken	speak
+ENIRR	gave	given	give
+ENIRR	found	found	find
+ENIRR	sold	sold	sell
+ENIRR	read	read	read
+ENIRR	wrote	written	write
+ENIRR	left	left	leave
+ENIRR	thought	thought	think
+ENIRR	got	got	get
+ENIRR	told	told	tell
+ENIRR	understood	understood	understand
+ENIRR	brought	brought	bring
+ENIRR	bought	bought	buy
+ENIRR	sang	sung	sing
+ENIRR	ran	run	run
+ENIRR	sat	sat	sit
+ENIRR	stood	stood	stand
+ENIRR	fell	fallen	fall
+ENIRR	held	held	hold
+ENIRR	kept	kept	keep
+ENIRR	lost	lost	lose
+ENIRR	met	met	meet
+ENIRR	paid	paid	pay
+ENIRR	sent	sent	send
+ENIRR	spent	spent	spend
+ENIRR	heard	heard	hear
+ENIRR	felt	felt	feel
+ENIRR	became	become	become
+ENIRR	began	begun	begin
+ENIRR	broke	broken	break
+ENIRR	built	built	build
+ENIRR	caught	caught	catch
+ENIRR	chose	chosen	choose
+ENIRR	cut	cut	cut
+ENIRR	drove	driven	drive
+ENIRR	flew	flown	fly
+ENIRR	forgot	forgotten	forget
+ENIRR	grew	grown	grow
+ENIRR	hid	hidden	hide
+ENIRR	hit	hit	hit
+ENIRR	knew	known	know
+ENIRR	laid	laid	lay
+ENIRR	led	led	lead
+ENIRR	let	let	let
+ENIRR	lay	lain	lie
+ENIRR	meant	meant	mean
+ENIRR	rode	ridden	ride
+ENIRR	rang	rung	ring
+ENIRR	rose	risen	rise
+ENIRR	sought	sought	seek
+ENIRR	shook	shaken	shake
+ENIRR	shot	shot	shoot
+ENIRR	shut	shut	shut
+ENIRR	swam	swum	swim
+ENIRR	taught	taught	teach
+ENIRR	threw	thrown	throw
+ENIRR	woke	woken	wake
+ENIRR	wore	worn	wear
+ENIRR	won	won	win
+ENIRR	fought	fought	fight
+ENIRR	fed	fed	feed
+ENIRR	dug	dug	dig
+ENIRR	drew	drawn	draw
+ENIRR	blew	blown	blow
+ENIRR	bit	bitten	bite
+ENIRR	froze	frozen	freeze
+ENIRR	hung	hung	hang
+ENIRR	slid	slid	slide
+ENIRR	spat	spat	spit
+ENIRR	stole	stolen	steal
+ENIRR	struck	struck	strike
+ENIRR	swore	sworn	swear
+ENIRR	tore	torn	tear
+ENIRR	wept	wept	weep
+ENIRR	bore	born	bear
+ENIRR	lit	lit	light
+ENIRR	became	become	become
+
+# English irregular verbs added in 1.4
+ENIRR	stuck	stuck	stick
+ENIRR	sprang	sprung	spring
+ENIRR	bent	bent	bend
+ENIRR	crept	crept	creep
+ENIRR	swept	swept	sweep
+ENIRR	fled	fled	flee
+ENIRR	sank	sunk	sink
+ENIRR	shone	shone	shine
+ENIRR	burst	burst	burst
+ENIRR	spread	spread	spread
+ENIRR	cost	cost	cost
+ENIRR	hurt	hurt	hurt
+ENIRR	set	set	set
+ENIRR	beat	beaten	beat
+ENIRR	bled	bled	bleed
+ENIRR	clung	clung	cling
+ENIRR	dealt	dealt	deal
+ENIRR	dreamt	dreamt	dream
+ENIRR	flung	flung	fling
+ENIRR	knelt	knelt	kneel
+ENIRR	lent	lent	lend
+ENIRR	swung	swung	swing
+ENIRR	wound	wound	wind
+ENIRR	forgave	forgiven	forgive
+ENIRR	overcame	overcome	overcome
+ENIRR	stank	stunk	stink
+ENIRR	sewed	sewn	sew
+ENIRR	spun	spun	spin
+ENIRR	split	split	split
+ENIRR	upset	upset	upset
+ENIRR	withdrew	withdrawn	withdraw
+ENIRR	undid	undone	undo
+
+# ENVERB  english-verb(phrase)  walloon-infinitive
+#   Verb choices learned from the parallel text (Le jour où Monsieur est revenu / Li djoû k' Monsieu
+#   a rivnou): for each English verb, the Walloon verb the translator used most (see README, 1.4).
+#   A leading "si " / "s' " marks a reflexive verb (si lever: dji m' lieve, i s' lieve).
+ENVERB	look	waitî
+ENVERB	look at	loukî
+ENVERB	wait	ratinde
+ENVERB	wait for	ratinde
+ENVERB	hear	etinde
+ENVERB	think	sondjî
+ENVERB	seem	shonner
+ENVERB	move	bodjî
+ENVERB	carry	poirter
+ENVERB	pull	saetchî
+ENVERB	fall	toumer
+ENVERB	bring	amoenner
+ENVERB	answer	responde
+ENVERB	reply	responde
+ENVERB	show	mostrer
+ENVERB	point	mostrer
+ENVERB	push	tchôkî
+ENVERB	climb	griper
+ENVERB	let	leyî
+ENVERB	follow	shuve
+ENVERB	grow	crexhe
+ENVERB	hide	catchî
+ENVERB	listen	schoûter
+ENVERB	listen to	schoûter
+ENVERB	send	evoyî
+ENVERB	blow	shofler
+ENVERB	hang	pinde
+ENVERB	empty	vudî
+ENVERB	try	sayî
+ENVERB	stop	arester
+ENVERB	burn	broûler
+ENVERB	lose	piede
+ENVERB	walk	roter
+ENVERB	fetch	cweri
+ENVERB	ring	souner
+ENVERB	fill	rimpli
+ENVERB	learn	aprinde
+ENVERB	gather	rashonner
+ENVERB	lean	aspoyî
+ENVERB	roll	rôler
+ENVERB	count	conter
+ENVERB	fly	voler
+ENVERB	turn	tourner
+ENVERB	draw	dessiner
+ENVERB	wear	poirter
+ENVERB	close	serer
+ENVERB	call	lomer
+ENVERB	begin	ataker
+ENVERB	start	ataker
+ENVERB	go out	moussî foû
+ENVERB	go in	moussî
+ENVERB	come in	intrer
+ENVERB	go up	monter
+ENVERB	come up	monter
+ENVERB	go down	dischinde
+ENVERB	come down	dischinde
+ENVERB	go back	raler
+ENVERB	come back	rivni
+ENVERB	get up	si lever
+ENVERB	stand up	si lever
+ENVERB	pick up	ramasser
+ENVERB	give up	rinoncî
+ENVERB	enter	moussî
+ENVERB	open	drovi
+ENVERB	die	mori
+ENVERB	ask	dimander
+ENVERB	pick	ramasser
+ENVERB	clean	ricurer
+ENVERB	throw	taper
+ENVERB	become	divni
+ENVERB	need	aveur mezåjhe di
+ENVERB	get ready	aprester
+ENVERB	get closer	aprepyî
+ENVERB	go on	continouwer
+ENVERB	wake up	si dispierter
+ENVERB	turn round	si ritourner
+ENVERB	turn around	si ritourner
+ENVERB	lie down	si coûtchî
+
+# NAME  english  walloon   (names as the translator spells them; unknown capitalised words are kept)
+NAME	Alex	Zande
+NAME	Alexandre	Aligzande
+NAME	Monsieur	Monsieu
+NAME	Monseigneur	Monsigneur
+NAME	Polaître	Polaisse
+NAME	Magenne	Madjene
+NAME	Marianne	Mayane
+NAME	Bourlouf	Bourlouf
+NAME	Ernote	Ernote
+NAME	Pirlot	Pirlot
+NAME	Brogne	Brogne
+NAME	Duves	Duves
+NAME	Lenne	Lene
+NAME	Leffe	Léfe
+NAME	Manebais	Mânebay
+NAME	Sambre	Sambe
+NAME	Meuse	Mouze
+NAME	Telangile	Telandjîle
+NAME	Adrien	Adrien
+NAME	Fine	Fine
+
+# ENWORD  english  walloon  gender   (words the dictionary lacks, learned from the parallel text:
+#   the Walloon word the translator used where the English has this word; gender from the articles
+#   the translator puts before it)
+ENWORD	baron	baron	m
+ENWORD	valet	vårlet	m
+ENWORD	traction engine	locomobile	f
+ENWORD	engine	locomobile	f
+ENWORD	gravel	graevîs	m
+ENWORD	terrace	terasse	f
+ENWORD	workman	ovrî	m
+ENWORD	workmen	ovrîs	mpl
+ENWORD	tray	platea	m
+ENWORD	alderman	scabén	m
+ENWORD	silence	silince	m
+ENWORD	henhouse	poli	m
+ENWORD	duct	ecdût	m
+ENWORD	goggles	berikes	fpl
+ENWORD	sack	saetch	m
+ENWORD	porch	posti	m
+ENWORD	loneliness	disseulance	f
+ENWORD	herdsman	hierdî	m
+ENWORD	esplanade	planeure	f
+ENWORD	nettle	ôrteye	f
+ENWORD	ember	braijhe	f
+ENWORD	reed	cladjot	m
+ENWORD	tank	citere	f
+ENWORD	gazette	gazete	f
+ENWORD	scaffolding	hourdaedje	m
+ENWORD	trailer	tchår	m
+ENWORD	turnip	navea	m
+ENWORD	mast	mastea	m
+ENWORD	spy	espiyon	m
+ENWORD	creature	biesse	f
+ENWORD	penny-farthing	grand bi	m
+#
+# NVERB  rifondou-lemma  namur-infinitive  past-participle  present(6)  imperfect(6)  future(6)  conditional(6)  subjunctive(6)
+#   Namur verbs from Ch. Denis, Dictionnaire francais-wallon d'apres Nameur et avaur-la: esse and awè from the tables
+#   (pp. 531-534); the others put together from example sentences in section A, gaps filled on the regular pattern.
+#   Regular verbs need no row: endings are generated from the tables on pp. 535-544.
+NVERB	esse	yèsse	stî	so,ès,èst,èstans,èstoz,sont	èsteûve,èsteûves,èsteûve,èstin.n',èstîz,èstin.n'	sèrè,sèrès,sèrè,sèrans,sèroz,sèront	sèreûve,sèreûves,sèreûve,sèrin.n',sèrîz,sèrin.n'	fuche,fuches,fuche,fuchanche,fuchoche,fuchenuche
+NVERB	aveur	awè	yeû	a,as,a,avans,avoz,ont	aveûve,aveûves,aveûve,avin.n',avîz,avin.n'	aurè,aurès,aurè,aurans,auroz,auront	aureûve,aureûves,aureûve,aurin.n',aurîz,aurin.n'	eûche,eûches,eûche,eûchanche,eûchoche,eûchenuche
+NVERB	awè	awè	yeû	a,as,a,avans,avoz,ont	aveûve,aveûves,aveûve,avin.n',avîz,avin.n'	aurè,aurès,aurè,aurans,auroz,auront	aureûve,aureûves,aureûve,aurin.n',aurîz,aurin.n'	eûche,eûches,eûche,eûchanche,eûchoche,eûchenuche
+NVERB	aler	aler	stî	va,vas,va,alans,aloz,vont	aleûve,aleûves,aleûve,alin.n',alîz,alin.n'	îrè,îrès,îrè,îrans,îroz,îront	îreûve,îreûves,îreûve,îrin.n',îrîz,îrin.n'	vaye,vayes,vaye,vayanche,vayoche,vayenuche
+NVERB	fé	fé	faît	faî,faîs,faît,fians,fioz,faîyenut	fieûve,fieûves,fieûve,fiin.n',fiîz,fiin.n'	frè,frès,frè,frans,froz,front	freûve,freûves,freûve,frin.n',frîz,frin.n'	faîye,faîyes,faîye,fianche,fioche,faîyenuche
+NVERB	dire	dîre	dit	di,dis,dit,dijans,dijoz,dijenut	dijeûve,dijeûves,dijeûve,dijin.n',dijîz,dijin.n'	dîrè,dîrès,dîrè,dîrans,dîroz,dîront	dîreûve,dîreûves,dîreûve,dîrin.n',dîrîz,dîrin.n'	dije,dijes,dije,dijanche,dijoche,dijenuche
+NVERB	vey	veûy	vèyu	vwè,vwès,vwèt,vèyans,vèyoz,vèyenut	vèyeûve,vèyeûves,vèyeûve,vèyin.n',vèyîz,vèyin.n'	vièrè,vièrès,vièrè,vièrans,vièroz,vièront	vièreûve,vièreûves,vièreûve,vièrin.n',vièrîz,vièrin.n'	vèye,vèyes,vèye,vèyanche,vèyoche,vèyenuche
+NVERB	vir	veûy	vèyu	vwè,vwès,vwèt,vèyans,vèyoz,vèyenut	vèyeûve,vèyeûves,vèyeûve,vèyin.n',vèyîz,vèyin.n'	vièrè,vièrès,vièrè,vièrans,vièroz,vièront	vièreûve,vièreûves,vièreûve,vièrin.n',vièrîz,vièrin.n'	vèye,vèyes,vèye,vèyanche,vèyoche,vèyenuche
+NVERB	poleur	p'lu	p'lu	pou,pous,pout,p'lans,p'loz,polenut	p'leûve,p'leûves,p'leûve,p'lin.n',p'lîz,p'lin.n'	pôrè,pôrès,pôrè,pôrans,pôroz,pôront	pôreûve,pôreûves,pôreûve,pôrin.n',pôrîz,pôrin.n'	pole,poles,pole,p'lanche,p'loche,polenuche
+NVERB	voleur	v'lu	v'lu	vou,vous,vout,v'lans,v'loz,volenut	v'leûve,v'leûves,v'leûve,v'lin.n',v'lîz,v'lin.n'	vôrè,vôrès,vôrè,vôrans,vôroz,vôront	vôreûve,vôreûves,vôreûve,vôrin.n',vôrîz,vôrin.n'	vole,voles,vole,v'lanche,v'loche,volenuche
+NVERB	sawè	sawè	seû	sé,sés,sét,savans,savoz,savenut	saveûve,saveûves,saveûve,savin.n',savîz,savin.n'	saurè,saurès,saurè,saurans,sauroz,sauront	saureûve,saureûves,saureûve,saurin.n',saurîz,saurin.n'	save,saves,save,savanche,savoche,savenuche
+NVERB	saveur	sawè	seû	sé,sés,sét,savans,savoz,savenut	saveûve,saveûves,saveûve,savin.n',savîz,savin.n'	saurè,saurès,saurè,saurans,sauroz,sauront	saureûve,saureûves,saureûve,saurin.n',saurîz,saurin.n'	save,saves,save,savanche,savoche,savenuche
+NVERB	vini	v'nu	v'nu	vin,vins,vint,v'nans,v'noz,vègnenut	v'neûve,v'neûves,v'neûve,v'nin.n',v'nîz,v'nin.n'	vêrè,vêrès,vêrè,vêrans,vêroz,vêront	vêreûve,vêreûves,vêreûve,vêrin.n',vêrîz,vêrin.n'	vègne,vègnes,vègne,v'nanche,v'noche,vègnenuche
+NVERB	prinde	prinde	pris	prind,prinds,prind,purdans,purdoz,pudenut	purdeûve,purdeûves,purdeûve,purdin.n',purdîz,purdin.n'	pudrè,pudrès,pudrè,pudrans,pudroz,pudront	pudreûve,pudreûves,pudreûve,pudrin.n',pudrîz,pudrin.n'	prinde,prindes,prinde,purdanche,purdoche,prindenuche
+NVERB	mete	mète	mètu	mèt,mèts,mèt,mètans,mètoz,mètenut	mèteûve,mèteûves,mèteûve,mètin.n',mètîz,mètin.n'	mètrè,mètrès,mètrè,mètrans,mètroz,mètront	mètreûve,mètreûves,mètreûve,mètrin.n',mètrîz,mètrin.n'	mète,mètes,mète,mètanche,mètoche,mètenuche
+NVERB	boere	bwêre	bèvu	bwè,bwès,bwèt,bèvans,bèvoz,bèvenut	bèveûve,bèveûves,bèveûve,bèvin.n',bèvîz,bèvin.n'	bwêrè,bwêrès,bwêrè,bwêrans,bwêroz,bwêront	bwêreûve,bwêreûves,bwêreûve,bwêrin.n',bwêrîz,bwêrin.n'	bwève,bwèves,bwève,bèvanche,bèvoche,bwèvenuche
+NVERB	scrire	scrîre	scrît	scrî,scrîs,scrît,scrîjans,scrîjoz,scrîjenut	scrîjeûve,scrîjeûves,scrîjeûve,scrîjin.n',scrîjîz,scrîjin.n'	scrîrè,scrîrès,scrîrè,scrîrans,scrîroz,scrîront	scrîreûve,scrîreûves,scrîreûve,scrîrin.n',scrîrîz,scrîrin.n'	scrîje,scrîjes,scrîje,scrîjanche,scrîjoche,scrîjenuche
+NVERB	lére	lîre	lî	lî,lîs,lît,lîjans,lîjoz,lîjenut	lîjeûve,lîjeûves,lîjeûve,lîjin.n',lîjîz,lîjin.n'	lîrè,lîrès,lîrè,lîrans,lîroz,lîront	lîreûve,lîreûves,lîreûve,lîrin.n',lîrîz,lîrin.n'	lîje,lîjes,lîje,lîjanche,lîjoche,lîjenuche
+NVERB	doirmi	dwârmu	dwârmu	dwâme,dwâmes,dwâme,dwârmans,dwârmoz,dwâmenut	dwârmeûve,dwârmeûves,dwârmeûve,dwârmin.n',dwârmîz,dwârmin.n'	dwâmerè,dwâmerès,dwâmerè,dwâmerans,dwâmeroz,dwâmeront	dwâmereûve,dwâmereûves,dwâmereûve,dwâmerin.n',dwâmerîz,dwâmerin.n'	dwâme,dwâmes,dwâme,dwârmanche,dwârmoche,dwâmenuche
+NVERB	dimani	dimèrer	dimèré	dimère,dimères,dimère,dimèrans,dimèrez,dimèrenut	dimèreûve,dimèreûves,dimèreûve,dimèrin.n',dimèrîz,dimèrin.n'	dimèrerè,dimèrerès,dimèrerè,dimèrerans,dimèreroz,dimèreront	dimèrereûve,dimèrereûves,dimèrereûve,dimèrerin.n',dimèrerîz,dimèrerin.n'	dimère,dimères,dimère,dimèranche,dimèroche,dimèrenuche
+NVERB	diner	d'ner	d'né	done,dones,done,d'nans,d'nez,donenut	d'neûve,d'neûves,d'neûve,d'nin.n',d'nîz,d'nin.n'	donerè,donerès,donerè,donerans,doneroz,doneront	donereûve,donereûves,donereûve,donerin.n',donerîz,donerin.n'	done,dones,done,d'nanche,d'noche,donenuche
+NVERB	magnî	mougnî	mougnî	mougne,mougnes,mougne,mougnans,mougnîz,mougnenut	mougneûve,mougneûves,mougneûve,mougnin.n',mougnîz,mougnin.n'	mougnerè,mougnerès,mougnerè,mougnerans,mougneroz,mougneront	mougnereûve,mougnereûves,mougnereûve,mougnerin.n',mougnerîz,mougnerin.n'	mougne,mougnes,mougne,mougnanche,mougnoche,mougnenuche
+NVERB	inmer	in.mer	in.mé	in.me,in.mes,in.me,in.mans,in.mez,in.menut	in.meûve,in.meûves,in.meûve,in.min.n',in.mîz,in.min.n'	in.merè,in.merès,in.merè,in.merans,in.meroz,in.meront	in.mereûve,in.mereûves,in.mereûve,in.merin.n',in.merîz,in.merin.n'	in.me,in.mes,in.me,in.manche,in.moche,in.menuche
+NVERB	atchter	acheter	acheté	achetéye,achetéyes,achetéye,achetans,achetez,achetéyenut	acheteûve,acheteûves,acheteûve,achetin.n',achetîz,achetin.n'	achetéyerè,achetéyerès,achetéyerè,achetéyerans,achetéyeroz,achetéyeront	achetéyereûve,achetéyereûves,achetéyereûve,achetéyerin.n',achetéyerîz,achetéyerin.n'	achetéye,achetéyes,achetéye,achetanche,achetéche,achetéyenuche
+#
+# NWORD  rifondou  namur     function words in Namur sentences
+NWORD	a	à
+NWORD	å	au
+NWORD	ås	aus
+NWORD	al	al
+NWORD	del	dèl
+NWORD	des	dès
+NWORD	les	lès
+NWORD	ene	one
+NWORD	mes	mès
+NWORD	tes	tès
+NWORD	ses	sès
+NWORD	ces	cès
+NWORD	leus	leûs
+NWORD	leu	leû
+NWORD	cisse	ci
+NWORD	cist	ci
+NWORD	ele	èle
+NWORD	elle	èle
+NWORD	et	èt
+NWORD	ki	qui
+NWORD	k'	qu'
+NWORD	kî	quî
+NWORD	cwè	qwè
+NWORD	cwand	quand
+NWORD	pocwè	poqwè
+NWORD	wice	èwou
+NWORD	nén	nin
+NWORD	rén	rin
+NWORD	måy	jamaîs
+NWORD	so	su
+NWORD	vaici	véci
+NWORD	est	èst
+NWORD	e-st	è-st
+NWORD	zels	zèls
+NWORD	leye	lèye
+NWORD	lu	li
+NWORD	djel	djè l'
+NWORD	nel	nè l'
+NWORD	kel	què l'
+NWORD	mel	mè l'
+NWORD	tel	tè l'
+NWORD	minme	min.me
+NWORD	bén	bin
+NWORD	ayir	ayîr
+NWORD	ouy	audjoûrdu
+NWORD	çoula	ça
+NWORD	asteure	asteûre
+#   nouns as spelled in the example sentences of section A
+NWORD	lete	lète
+NWORD	peme	pome
+NWORD	live	lîve
+NWORD	sour	soû
+NWORD	bire	bîre
+NWORD	fré	frére
+NWORD	djårdén	djârdin
+NWORD	efant	èfant
+NWORD	evoye	èvôye
+NWORD	tåve	tauve
+NWORD	pere	pére
+NWORD	mere	mére
+NWORD	gåre	gâre
+# more irregular English verbs (past, participle, base)
+ENIRR	showed	shown	show
+ENIRR	burnt	burnt	burn
+NWORD	nozôtes	nos-ôtes
+NWORD	ci	ci
+NWORD	ewou	èwou
+#
+# ENPICK  n|a  english  walloon  gender       the everyday word for common English words (checked by hand against
+#   the dictionary's French and, where it has the word, the translator's choice in the parallel text)
+ENPICK	n	girl	båshele	f
+ENPICK	n	woman	feme	f
+ENPICK	n	daughter	feye	f
+ENPICK	n	thief	voleur	m
+ENPICK	n	stranger	etrindjir	m
+ENPICK	n	teacher	madjuster	m
+ENPICK	n	window	finiesse	f
+ENPICK	n	stairs	montêyes	fpl
+ENPICK	n	table	tåve	f
+ENPICK	n	city	veye	f
+ENPICK	n	lake	lak	m
+ENPICK	n	field	tchamp	m
+ENPICK	n	forest	bwès	m
+ENPICK	n	leaf	fouye	f
+ENPICK	n	grass	yebe	f
+ENPICK	n	river	rivire	f
+ENPICK	n	cloud	nûlêye	f
+ENPICK	n	star	stoele	f
+ENPICK	n	ground	tere	f
+ENPICK	n	stone	pire	f
+ENPICK	n	valley	valêye	f
+ENPICK	n	bear	ourse	m
+ENPICK	n	potato	canada	m
+ENPICK	n	carrot	carote	f
+ENPICK	n	cup	jate	f
+ENPICK	n	bowl	jate	f
+ENPICK	n	box	boesse	f
+ENPICK	n	bottle	boteye	f
+ENPICK	n	plate	assiete	f
+ENPICK	n	cart	tcherete	f
+ENPICK	n	plane	avion	f
+ENPICK	n	aeroplane	avion	f
+ENPICK	n	airplane	avion	f
+ENPICK	n	hair	tchveas	mpl
+ENPICK	n	ear	oreye	f
+ENPICK	n	nose	nez	m
+ENPICK	n	neck	cô	m
+ENPICK	n	arm	brès	m
+ENPICK	n	belly	vinte	m
+ENPICK	n	shirt	tchimijhe	f
+ENPICK	n	shoe	solé	m
+ENPICK	n	needle	aweye	f
+ENPICK	n	cloth	toele	f
+ENPICK	n	evening	vesprêye	f
+ENPICK	n	time	tins	m
+ENPICK	n	january	djanvî	m
+ENPICK	n	end	difén	f
+ENPICK	n	piece	boket	m
+ENPICK	n	part	pårt	f
+ENPICK	n	lie	minte	f
+ENPICK	n	party	fiesse	f
+ENPICK	n	game	djeu	m
+ENPICK	n	story	istwere	f
+ENPICK	n	cold	froed	m
+ENPICK	n	illness	maladeye	f
+ENPICK	n	pain	må	m
+ENPICK	n	funeral	eteremint	m
+ENPICK	n	home	måjhon	f
+ENPICK	n	house	måjhon	f
+ENPICK	n	stable	ståve	f
+ENPICK	n	grandfather	grand-pere	m
+ENPICK	n	grandmother	grand-mere	f
+ENPICK	n	fly	moxhe	f
+ENPICK	n	nut	noejhe	f
+ENPICK	a	large	grand	a
+ENPICK	a	ugly	laid	a
+ENPICK	a	mean	mexhant	a
+ENPICK	a	stupid	biesse	a
+ENPICK	a	thin	tene	a
+ENPICK	a	fast	roed	a
+ENPICK	a	new	novea	a
+ENPICK	a	clean	net	a
+ENPICK	a	green	vert	a
+ENPICK	a	brown	brun	a
+ENPICK	a	pink	rôze	a
+ENPICK	a	bright	clair	a
+ENPICK	a	beautiful	bea	a
+ENPICK	a	same	minme	a
+ENPICK	a	free	libe	a
+ENPICK	a	happy	binåjhe	a
+ENPICK	a	clever	malén	a
+ENPICK	a	nice	binamé	a
+# everyday verbs and function words
+ENVERB	cook	coujhener
+ENVERB	bake	cure
+ENVERB	wash	låver
+ENVERB	clean	netyî
+ENVERB	wake	dispierter
+ENVERB	wake up	si dispierter
+ENVERB	bring	apoirter
+ENVERB	help	aidî
+ENVERB	laugh	rire
+ENVERB	smile	sorire
+ENVERB	touch	djonde
+ENVERB	feel	sinti
+ENVERB	smell	sinti
+ENVERB	taste	goster
+ENVERB	arrive	ariver
+ENVERB	return	rivni
+ENVERB	fight	si bate
+ENVERB	win	wangnî
+ENVERB	milk	moude
+ENVERB	tie	loyî
+ENVERB	pour	vudî
+ENVERB	dress	moussî
+ENVERB	rest	si ripoizer
+ENVERB	dry	setchî
+ENVERB	warm	tchåfer
+ENVERB	miss	manker
+ENVERB	knit	tricoter
+ENVERB	drive	moenner
+ENVERB	happen	ariver
+ENVERB	sit	esse ashî
+ENVERB	stand	esse astampé
+ENVERB	visit	aler vey
+ENVERB	mend	remantchî
+ENVERB	repair	remantchî
+ENVERB	get	riçure
+ENVERB	fear	awè peu di
+ENVERB	leave	kiter
+ENVERB	begin	ataker
+ENVERB	start	ataker
+ENVERB	go up	monter
+ENVERB	go down	dischinde
+ENFUNC	too	eto
+ENFUNC	also	eto
+ENFUNC	toomuch	di trop
+ENFUNC	only	seulmint
+ENFUNC	or	ou
+ENFUNC	later	pus tård
+ENFUNC	outside	å dfoû
+ENFUNC	downstairs	al valêye
+ENFUNC	nowhere	nole pårt
+ENFUNC	soon	bén rade
+ENFUNC	today	ouy
+ENFUNC	tonight	al nute
+ENFUNC	many	bråmint
+ENFUNC	much	bråmint
+ENFUNC	together	eshonne
+ENFUNC	almost	cåzu
+ENFUNC	already	dedja
+ENFUNC	maybe	motoit
+ENFUNC	perhaps	motoit
+ENFUNC	never	måy
+ENFUNC	enough	assez
+ENFUNC	badly	må
+ENFUNC	quickly	rade
+ENFUNC	slowly	doûçmint
+# WAFEM  masculine  feminine     adjectives whose feminine is not simply -e
+WAFEM	bon	boune
+WAFEM	blanc	blanke
+WAFEM	seu	seule
+WAFEM	vert	vete
+WAFEM	vî	viye
+WAFEM	noû	nouve
+WAFEM	long	longue
+WAFEM	gros	grosse
+WAFEM	spès	spesse
+WAFEM	crås	cråsse
+WAFEM	bas	basse
+WAFEM	mwais	mwaijhe
+WAFEM	fås	fåsse
+WAFEM	ledjir	ledjire
+WAFEM	tchir	tchire
+WAFEM	prumî	prumire
+WAFEM	dierin	dierinne
+WAFEM	bleu	bleuwe
+WAFEM	gris	grijhe
+WAFEM	doûs	doûce
+WAFEM	djalous	djalouse
+WAFEM	plin	plinne
+WAFEM	malén	malene
+WAFEM	fén	fene
+WAFEM	måva	måva
+WAFEM	sec	setche
+WAFEM	franc	franke
+WAFEM	frisket	friskete
+WAFEM	haîtî	haîteye
+# irregular verbs; coreut, corant, corou, riyeut, rçû, rçuveut are attested in the parallel text, the rest follows the pattern
+VERB	rire	laugh	irr	ri,ris,rit,riyans,riyoz,riyèt	riyeu,riyeus,riyeut,riyins,riyîz,riyint	rirè,rirès,rirè,rirans,riroz,riront	rireu,rireus,rireut,ririns,rirîz,rirint	ri	riyant
+VERB	sorire	smile	irr	sori,soris,sorit,soriyans,soriyoz,soriyèt	soriyeu,soriyeus,soriyeut,soriyins,soriyîz,soriyint	sorirè,sorirès,sorirè,sorirans,soriroz,soriront	sorireu,sorireus,sorireut,soririns,sorirîz,sorirint	sori	soriyant
+VERB	cori	run	irr	cour,cours,court,corans,coroz,corèt	coreu,coreus,coreut,corins,corîz,corint	courrè,courrès,courrè,courrans,courroz,courront	courreu,courreus,courreut,courrins,courrîz,courrint	corou	corant
+VERB	riçure	receive	irr	riçû,riçûs,riçût,riçuvans,riçuvoz,riçuvèt	riçuveu,riçuveus,riçuveut,riçuvins,riçuvîz,riçuvint	riçûrè,riçûrès,riçûrè,riçûrans,riçûroz,riçûront	riçûreu,riçûreus,riçûreut,riçûrins,riçûrîz,riçûrint	riçû	riçuvant
+NWORD	oreye	orèye
+NWORD	boteye	botèye
+NWORD	viye	vîye
+ENPICK	n	february	fevrî	m
+ENPICK	n	march	måss	m
+ENPICK	n	april	avri	m
+ENPICK	n	may	may	m
+ENPICK	n	june	djun	m
+ENPICK	n	july	djulete	m
+ENPICK	n	august	awousse	m
+ENPICK	n	september	setimbe	m
+ENPICK	n	october	octôbe	m
+ENPICK	n	november	nôvimbe	m
+ENPICK	n	december	decimbe	m
+ENFUNC	often	sovint
+ENFUNC	sometimes	des côps
+ENFUNC	really	vormint
+ENPICK	n	snow	nive	f
+ENVERB	put on	mete
+ENVERB	sit down	si ashir
+VERB	ashir	sit	irr	ashî,ashîs,ashît,ashians,ashioz,ashièt	ashieu,ashieus,ashieut,ashins,ashîz,ashint	ashîrè,ashîrès,ashîrè,ashîrans,ashîroz,ashîront	ashîreu,ashîreus,ashîreut,ashîrins,ashîrîz,ashîrint	ashî	ashiant
+IDIOM	esse evoye	be gone
+ENFUNC	upstairs	å hôt
+ENFUNC	while	dismetant ki
+ENPICK	n	bee	moxhe	f
+ENVERB	feed	nouri
+ENVERB	remember	si rapinser
+ENPICK	n	job	mestî	m
+VERB	cure	bake	irr	cu,cus,cût,cujhans,cujhoz,cujhèt	cujheu,cujheus,cujheut,cujhins,cujhîz,cujhint	curè,curès,curè,curans,curoz,curont	cureu,cureus,cureut,curins,curîz,curint	cût	cujhant
+VERB	sinti	feel	irr	sin,sins,sint,sintans,sintoz,sintèt	sinteu,sinteus,sinteut,sintins,sintîz,sintint	sintirè,sintirès,sintirè,sintirans,sintiroz,sintiront	sintireu,sintireus,sintireut,sintirins,sintirîz,sintirint	sintou	sintant
+NWORD	èn	on
+ENPICK	n	news	novele	f
+VERB	piede	lose	irr	pied,pieds,pied,pierdans,pierdoz,pierdèt	pierdeu,pierdeus,pierdeut,pierdins,pierdîz,pierdint	piedrè,piedrès,piedrè,piedrans,piedroz,piedront	piedreu,piedreus,piedreut,piedrins,piedrîz,piedrint	pierdou	pierdant
+# Walloon -> English only (read by wa2en.hpp)
+# WAWORD wa en pos    WAPHRASE wa en kind    WAVERB lemma en    WAREFL lemma en (with s')    WAFORM form lemma tense person
+WAWORD	plaece	room	n
+WAWORD	ouxh	door	n
+WAWORD	ouxhlet	hatch	n
+WAWORD	carotche	carriage	n
+WAWORD	platea	tray	n
+WAWORD	coron	end	n
+WAWORD	éndjole	machine	n
+WAWORD	buro	study	n
+WAWORD	vårlet	valet	n
+WAWORD	meur	wall	n
+WAWORD	mwin	hand	n
+WAWORD	graevî	gravel	n
+WAWORD	copete	top	n
+WAWORD	ouy	eye	n
+WAWORD	tiesse	head	n
+WAWORD	cåve	cellar	n
+WAWORD	costé	side	n
+WAWORD	côp	time	n
+WAWORD	feye	time	n
+WAWORD	monde	world	n
+WAWORD	tere	ground	n
+WAWORD	brès	arm	n
+WAWORD	djoû	day	n
+WAWORD	aiwe	water	n
+WAWORD	tchestea	castle	n
+WAWORD	pa	father	n
+WAWORD	mere	mother	n
+WAWORD	man	mother	n
+WAWORD	soû	sister	n
+WAWORD	fré	brother	n
+WAWORD	spale	shoulder	n
+WAWORD	vizaedje	face	n
+WAWORD	boesse	box	n
+WAWORD	boket	piece	n
+WAWORD	brut	noise	n
+WAWORD	ovraedje	work	n
+WAWORD	ovrî	workman	n
+WAWORD	cinsresse	farmer's wife	n
+WAWORD	cinsî	farmer	n
+WAWORD	scabén	alderman	n
+WAWORD	locomobile	traction engine	n
+WAWORD	ecdût	duct	n
+WAWORD	buzea	pipe	n
+WAWORD	gurnî	attic	n
+WAWORD	colidôr	corridor	n
+WAWORD	poice	hall	n
+WAWORD	oujhene	factory	n
+WAWORD	fabrike	factory	n
+WAWORD	tåvlea	painting	n
+WAWORD	tchawe-sori	bat	n
+WAWORD	hignire	chimney	n
+WAWORD	toele	canvas	n
+WAWORD	vane	feather	n
+WAWORD	vanea	wing	n
+WAWORD	aiye	wing	n
+WAWORD	plome	feather	n
+WAWORD	hiede	herd	n
+WAWORD	comogne	common land	n
+WAWORD	sôdård	soldier	n
+WAWORD	sôdår	soldier	n
+WAWORD	lét	bed	n
+WAWORD	cur	leather	n
+WAWORD	dvant	front	n
+WAWORD	drî	back	n
+WAWORD	silince	silence	n
+WAWORD	sitêye	star	n
+WAWORD	lodjmint	lodging	n
+WAWORD	lodjisse	quarters	n
+WAWORD	narene	nose	n
+WAWORD	vinte	belly	n
+WAWORD	clotchî	bell tower	n
+WAWORD	scole	school	n
+WAWORD	tchambe	bedroom	n
+WAWORD	alêye	drive	n
+WAWORD	dréve	drive	n
+WAWORD	hapêye	moment	n
+WAWORD	moumint	moment	n
+WAWORD	eure	hour	n
+WAWORD	samwinne	week	n
+WAWORD	moes	month	n
+WAWORD	an	year	n
+WAWORD	anêye	year	n
+WAWORD	djin	person	n
+WAWORD	djins	people	n
+WAWORD	efant	child	n
+WAWORD	gamén	boy	n
+WAWORD	båshele	girl	n
+WAWORD	feme	woman	n
+WAWORD	ome	man	n
+WAWORD	biesse	animal	n
+WAWORD	tchén	dog	n
+WAWORD	tchet	cat	n
+WAWORD	tchivå	horse	n
+WAWORD	vatche	cow	n
+WAWORD	oujhea	bird	n
+WAWORD	mouchon	bird	n
+WAWORD	moxhon	bird	n
+WAWORD	tcherbon	coal	n
+WAWORD	feu	fire	n
+WAWORD	wapeur	steam	n
+WAWORD	foumire	smoke	n
+WAWORD	vint	wind	n
+WAWORD	solea	sun	n
+WAWORD	lune	moon	n
+WAWORD	nûlêye	cloud	n
+WAWORD	stoele	star	n
+WAWORD	stoelî	sky	n
+WAWORD	cir	sky	n
+WAWORD	plouve	rain	n
+WAWORD	nive	snow	n
+WAWORD	nute	night	n
+WAWORD	gnût	night	n
+WAWORD	matén	morning	n
+WAWORD	matinêye	morning	n
+WAWORD	vesprêye	evening	n
+WAWORD	después	later	n
+WAWORD	lete	letter	n
+WAWORD	evelope	envelope	n
+WAWORD	gazete	newspaper	n
+WAWORD	live	book	n
+WAWORD	papî	paper	n
+WAWORD	potche	pocket	n
+WAWORD	pocket	pocket	n
+WAWORD	tchimijhe	shirt	n
+WAWORD	tchapea	hat	n
+WAWORD	buze	top hat	n
+WAWORD	solé	shoe	n
+WAWORD	berike	goggles	n
+WAWORD	berikes	goggles	n
+WAWORD	loke	cloth	n
+WAWORD	saetch	sack	n
+WAWORD	sac	bag	n
+WAWORD	vere	glass	n
+WAWORD	boteye	bottle	n
+WAWORD	vén	wine	n
+WAWORD	pwin	bread	n
+WAWORD	fromaedje	cheese	n
+WAWORD	boure	butter	n
+WAWORD	canada	potato	n
+WAWORD	carote	carrot	n
+WAWORD	djote	cabbage	n
+WAWORD	tcheyire	chair	n
+WAWORD	tåve	table	n
+WAWORD	finiesse	window	n
+WAWORD	purnea	window	n
+WAWORD	cwåre	pane	n
+WAWORD	fornea	stove	n
+WAWORD	tchiminêye	fireplace	n
+WAWORD	levî	lever	n
+WAWORD	boton	button	n
+WAWORD	rowe	wheel	n
+WAWORD	volant	steering wheel	n
+WAWORD	aubussea	tree	n
+WAWORD	åbe	tree	n
+WAWORD	foyaedje	foliage	n
+WAWORD	foye	leaf	n
+WAWORD	fouye	leaf	n
+WAWORD	yebe	grass	n
+WAWORD	waide	meadow	n
+WAWORD	pré	meadow	n
+WAWORD	bwès	wood	n
+WAWORD	fetchire	fern	n
+WAWORD	fleur	flower	n
+WAWORD	djårdén	garden	n
+WAWORD	poli	henhouse	n
+WAWORD	poye	hen	n
+WAWORD	coine	corner	n
+WAWORD	veye	town	n
+WAWORD	viyaedje	village	n
+WAWORD	måjhon	house	n
+WAWORD	eglijhe	church	n
+WAWORD	tchapele	chapel	n
+WAWORD	baron	baron	n
+WAWORD	monsieu	Monsieur	name
+WAWORD	monsigneur	Monseigneur	name
+WAWORD	professeur	professor	n
+WAWORD	notåre	notary	n
+WAWORD	apoticåre	pharmacist	n
+WAWORD	docteur	doctor	n
+WAWORD	curé	priest	n
+WAWORD	rwè	king	n
+WAWORD	mwaisse	master	n
+WAWORD	mayeur	mayor	n
+WAWORD	façon	way	n
+WAWORD	pårt	part	n
+WAWORD	sôre	kind	n
+WAWORD	afwaire	thing	n
+WAWORD	sacwè	thing	n
+WAWORD	tchôze	thing	n
+WAWORD	idêye	idea	n
+WAWORD	mot	word	n
+WAWORD	no	name	n
+WAWORD	vwès	voice	n
+WAWORD	tuza	thought	n
+WAWORD	poenne	trouble	n
+WAWORD	dandjî	need	n
+WAWORD	fwin	hunger	n
+WAWORD	soe	thirst	n
+WAWORD	peu	fear	n
+WAWORD	fén	end	n
+WAWORD	fond	bottom	n
+WAWORD	hôteur	height	n
+WAWORD	longeur	length	n
+WAWORD	pwès	weight	n
+WAWORD	pîd	foot	n
+WAWORD	pî	foot	n
+WAWORD	djambe	leg	n
+WAWORD	pougn	fist	n
+WAWORD	doet	finger	n
+WAWORD	dint	tooth	n
+WAWORD	oraye	ear	n
+WAWORD	oreye	ear	n
+WAWORD	lepe	lip	n
+WAWORD	boke	mouth	n
+WAWORD	tchveas	hair	n
+WAWORD	moustatche	moustache	n
+WAWORD	båbe	beard	n
+WAWORD	cour	heart	n
+WAWORD	coir	body	n
+WAWORD	sonk	blood	n
+WAWORD	ombe	shadow	n
+WAWORD	loumire	light	n
+WAWORD	spexheu	darkness	n
+WAWORD	spexhû	darkness	n
+WAWORD	botike	shop	n
+WAWORD	tcherete	cart	n
+WAWORD	batea	boat	n
+WAWORD	mouze	Meuse	name
+WAWORD	meuze	Meuse	name
+WAWORD	sambe	Sambre	name
+WAWORD	espôzicion	exhibition	n
+WAWORD	gurnouye	frog	n
+WAWORD	pexhon	fish	n
+WAWORD	sintî	path	n
+WAWORD	astaedje	floor	n
+WAWORD	plantchî	floor	n
+WAWORD	plantche	board	n
+WAWORD	toet	roof	n
+WAWORD	tour	tower	n
+WAWORD	montêye	stairs	n
+WAWORD	montêyes	stairs	n
+WAWORD	gård	guard	n
+WAWORD	guere	war	n
+WAWORD	canon	gun	n
+WAWORD	soce	company	n
+WAWORD	tchanson	song	n
+WAWORD	note	note	n
+WAWORD	djeu	game	n
+WAWORD	fiesse	party	n
+WAWORD	bire	beer	n
+WAWORD	cafè	coffee	n
+WAWORD	tasse	cup	n
+WAWORD	fortchete	fork	n
+WAWORD	cotea	knife	n
+WAWORD	coutea	knife	n
+WAWORD	assiete	plate	n
+WAWORD	plate	plate	n
+WAWORD	pot	pot	n
+WAWORD	clé	key	n
+WAWORD	sere	lock	n
+WAWORD	crotchet	hook	n
+WAWORD	coide	rope	n
+WAWORD	cloke	bell	n
+WAWORD	xhuflet	whistle	n
+WAWORD	balon	balloon	n
+WAWORD	eplaeçmint	site	n
+WAWORD	boird	edge	n
+WAWORD	dame	lady	n
+WAWORD	notrece	lady	n
+WAWORD	madame	madam	n
+WAWORD	mamjhele	miss	n
+WAWORD	soçon	friend	n
+WAWORD	camaråde	friend	n
+WAWORD	vijhén	neighbour	n
+WAWORD	etrindjî	stranger	n
+WAWORD	voleur	thief	n
+WAWORD	cousse	race	n
+WAWORD	pas	step	n
+WAWORD	roye	line	n
+WAWORD	trô	hole	n
+WAWORD	pire	stone	n
+WAWORD	cayô	stone	n
+WAWORD	breke	brick	n
+WAWORD	brike	brick	n
+WAWORD	fier	iron	n
+WAWORD	ôr	gold	n
+WAWORD	keuve	copper	n
+WAWORD	sint	saint	n
+WAWORD	diåle	devil	n
+WAWORD	diu	God	n
+WAWORD	sprewe	starling	n
+WAWORD	tîxhon	German	n
+WAWORD	bouye	job	n
+WAWORD	mestî	job	n
+WAWORD	djournêye	day	n
+WAWORD	rén	nothing	pron
+WAWORD	propriyetåre	owner	n
+WAWORD	grile	gate	n
+WAWORD	bårire	gate	n
+WAWORD	intrêye	entrance	n
+WAWORD	rexhowe	exit	n
+WAWORD	rexheye	exit	n
+WAWORD	tchmin	road	n
+WAWORD	shîjh	six	n
+WAWORD	ågne	donkey	n
+WAWORD	åmaye	heifer	n
+WAWORD	boû	ox	n
+WAWORD	pourcea	pig	n
+WAWORD	poyon	chick	n
+WAWORD	vea	calf	n
+WAWORD	coshet	pig	n
+WAWORD	rexhe	meadow	n
+WAWORD	rivire	river	n
+WAWORD	corant	stream	n
+WAWORD	pont	bridge	n
+WAWORD	pontea	small bridge	n
+WAWORD	motoer	engine	n
+WAWORD	moteur	engine	n
+WAWORD	elice	propeller	n
+WAWORD	ridant	drawer	n
+WAWORD	årmå	wardrobe	n
+WAWORD	scrîvea	sign	n
+WAWORD	plan	plan	n
+WAWORD	dessén	drawing	n
+WAWORD	crayon	pencil	n
+WAWORD	intche	ink	n
+WAWORD	crole	curl	n
+WAWORD	soris	smile	n
+WAWORD	sorire	smile	n
+WAWORD	laumire	tear	n
+WAWORD	låme	tear	n
+WAWORD	tchôd	warmth	n
+WAWORD	froed	cold	n
+WAWORD	song	blood	n
+WAWORD	sondje	dream	n
+WAWORD	sokete	stump	n
+WAWORD	some	sleep	n
+WAWORD	sopé	supper	n
+WAWORD	soper	supper	n
+WAWORD	dinner	lunch	n
+WAWORD	dedjuner	breakfast	n
+WAWORD	grand	big	a
+WAWORD	gros	big	a
+WAWORD	ptit	little	a
+WAWORD	pitit	little	a
+WAWORD	pitite	little	a
+WAWORD	bea	beautiful	a
+WAWORD	bele	beautiful	a
+WAWORD	bon	good	a
+WAWORD	boune	good	a
+WAWORD	bone	good	a
+WAWORD	vî	old	a
+WAWORD	viye	old	a
+WAWORD	ancyin	former	a
+WAWORD	djonne	young	a
+WAWORD	novea	new	a
+WAWORD	novele	new	a
+WAWORD	nouve	new	a
+WAWORD	noû	new	a
+WAWORD	long	long	a
+WAWORD	longue	long	a
+WAWORD	coûtche	short	a
+WAWORD	court	short	a
+WAWORD	hôt	high	a
+WAWORD	hôte	high	a
+WAWORD	bas	low	a
+WAWORD	basse	low	a
+WAWORD	lådje	wide	a
+WAWORD	sitroet	narrow	a
+WAWORD	sipès	thick	a
+WAWORD	spès	thick	a
+WAWORD	spesse	thick	a
+WAWORD	tene	thin	a
+WAWORD	fén	fine	a
+WAWORD	roed	stiff	a
+WAWORD	mol	soft	a
+WAWORD	deur	hard	a
+WAWORD	pezant	heavy	a
+WAWORD	ledjir	light	a
+WAWORD	plin	full	a
+WAWORD	plinne	full	a
+WAWORD	rimpli	full	a
+WAWORD	drole	strange	a
+WAWORD	binåjhe	happy	a
+WAWORD	mwais	bad	a
+WAWORD	mwaijhe	bad	a
+WAWORD	mwaijhes	bad	a
+WAWORD	pôve	poor	a
+WAWORD	ritche	rich	a
+WAWORD	tchir	expensive	a
+WAWORD	prôpe	own	a
+WAWORD	måssî	dirty	a
+WAWORD	måssîte	dirty	a
+WAWORD	net	clean	a
+WAWORD	nete	clean	a
+WAWORD	blanc	white	a
+WAWORD	blanke	white	a
+WAWORD	noer	black	a
+WAWORD	noere	black	a
+WAWORD	rodje	red	a
+WAWORD	vert	green	a
+WAWORD	vete	green	a
+WAWORD	bleu	blue	a
+WAWORD	bleuwe	blue	a
+WAWORD	djaene	yellow	a
+WAWORD	gris	grey	a
+WAWORD	grijhe	grey	a
+WAWORD	brun	brown	a
+WAWORD	rôze	pink	a
+WAWORD	clair	clear	a
+WAWORD	claire	clear	a
+WAWORD	spexhe	dark	a
+WAWORD	froed	cold	a
+WAWORD	froede	cold	a
+WAWORD	tchôd	hot	a
+WAWORD	tchôde	hot	a
+WAWORD	frexh	wet	a
+WAWORD	frexhe	wet	a
+WAWORD	setch	dry	a
+WAWORD	setche	dry	a
+WAWORD	seu	alone	a
+WAWORD	seule	only	a
+WAWORD	minme	same	a
+WAWORD	ôte	other	a
+WAWORD	prumî	first	a
+WAWORD	prumire	first	a
+WAWORD	deujhinme	second	a
+WAWORD	troejhinme	third	a
+WAWORD	dierin	last	a
+WAWORD	dierinne	last	a
+WAWORD	shuvant	next	a
+WAWORD	shuvante	next	a
+WAWORD	droet	straight	a
+WAWORD	droete	right	a
+WAWORD	hintche	left	a
+WAWORD	gåtche	left	a
+WAWORD	djusse	right	a
+WAWORD	fås	false	a
+WAWORD	veur	true	a
+WAWORD	vraiy	true	a
+WAWORD	malén	clever	a
+WAWORD	biesse	stupid	a
+WAWORD	sot	mad	a
+WAWORD	sote	mad	a
+WAWORD	nåjhi	tired	a
+WAWORD	malåde	ill	a
+WAWORD	moirt	dead	a
+WAWORD	moite	dead	a
+WAWORD	påjhûle	quiet	a
+WAWORD	påjhire	quiet	a
+WAWORD	keu	quiet	a
+WAWORD	franc	bold	a
+WAWORD	djinti	kind	a
+WAWORD	binamé	dear	a
+WAWORD	djoyeus	cheerful	a
+WAWORD	trisse	sad	a
+WAWORD	curieus	curious	a
+WAWORD	estrawordinaire	extraordinary	a
+WAWORD	strawôrdinaire	extraordinary	a
+WAWORD	sincieus	learned	a
+WAWORD	walon	Walloon	a
+WAWORD	francès	French	a
+WAWORD	almand	German	a
+WAWORD	belje	Belgian	a
+WAWORD	inglès	English	a
+WAWORD	merikin	American	a
+WAWORD	volant	flying	a
+WAWORD	volante	flying	a
+WAWORD	electrike	electric	a
+WAWORD	necessaire	necessary	a
+WAWORD	possibe	possible	a
+WAWORD	impossibe	impossible	a
+WAWORD	parey	similar	a
+WAWORD	parèy	similar	a
+WAWORD	ashî	sitting	a
+WAWORD	ashîte	sitting	a
+WAWORD	astampé	standing	a
+WAWORD	astampêye	standing	a
+WAWORD	coûtchî	lying down	a
+WAWORD	drovi	open	a
+WAWORD	drovou	open	a
+WAWORD	drovowe	open	a
+WAWORD	seré	closed	a
+WAWORD	clôs	closed	a
+WAWORD	catchî	hidden	a
+WAWORD	pierdou	lost	a
+WAWORD	fel	great	a
+WAWORD	fwebe	weak	a
+WAWORD	foite	strong	a
+WAWORD	laid	ugly	a
+WAWORD	laide	ugly	a
+WAWORD	nou	no	a
+WAWORD	nole	no	a
+WAWORD	tchaeke	each	det
+WAWORD	sifwait	such	a
+WAWORD	sifwaite	such	a
+WAWORD	ovrant	working	a
+WAWORD	tiene	lukewarm	a
+WAWORD	rond	round	a
+WAWORD	ronde	round	a
+WAWORD	cwårêye	square	a
+WAWORD	cwåré	square	a
+WAWORD	pontou	pointed	a
+WAWORD	contin	pleased	a
+WAWORD	contint	pleased	a
+WAWORD	etir	whole	a
+WAWORD	etire	whole	a
+WAWORD	todi	always	adv
+WAWORD	tofer	always	adv
+WAWORD	sovint	often	adv
+WAWORD	måy	never	adv
+WAWORD	asteure	now	adv
+WAWORD	adon	then	adv
+WAWORD	pu	then	adv
+WAWORD	puis	then	adv
+WAWORD	adonpwis	then	adv
+WAWORD	dabôrd	so	adv
+WAWORD	d'abôrd	so	adv
+WAWORD	d'aboird	first	adv
+WAWORD	ddja	already	adv
+WAWORD	dedja	already	adv
+WAWORD	co	still	adv
+WAWORD	eco	still	adv
+WAWORD	ossi	as	adv
+WAWORD	ossu	also	adv
+WAWORD	eto	too	adv
+WAWORD	foirt	very	adv
+WAWORD	bén	well	adv
+WAWORD	mî	better	adv
+WAWORD	trop	too	adv
+WAWORD	assez	enough	adv
+WAWORD	pus	more	adv
+WAWORD	moens	less	adv
+WAWORD	tant	so much	adv
+WAWORD	insi	like that	adv
+WAWORD	çoula	that	adv
+WAWORD	la	there	adv
+WAWORD	låvå	over there	adv
+WAWORD	chal	here	adv
+WAWORD	cial	here	adv
+WAWORD	vaici	here	adv
+WAWORD	evoye	away	adv
+WAWORD	dvins	inside	adv
+WAWORD	dvin	inside	adv
+WAWORD	divins	inside	adv
+WAWORD	djus	down	adv
+WAWORD	padrî	behind	adv
+WAWORD	pattavå	everywhere	adv
+WAWORD	pattotavå	everywhere	adv
+WAWORD	tocosté	everywhere	adv
+WAWORD	ottavå	through	adv
+WAWORD	totavå	everywhere	adv
+WAWORD	ådfoû	outside	adv
+WAWORD	lon	far	adv
+WAWORD	erî	far away	adv
+WAWORD	près	near	adv
+WAWORD	djondant	close by	adv
+WAWORD	rade	soon	adv
+WAWORD	abeye	quickly	adv
+WAWORD	vite	quickly	adv
+WAWORD	doûçmint	gently	adv
+WAWORD	pådjhûlmint	quietly	adv
+WAWORD	påjhûlmint	quietly	adv
+WAWORD	djusse	just	adv
+WAWORD	djustumint	precisely	adv
+WAWORD	seulmint	only	adv
+WAWORD	cåzu	almost	adv
+WAWORD	cåzumint	almost	adv
+WAWORD	prescåzu	almost	adv
+WAWORD	dandjureu	probably	adv
+WAWORD	motoit	perhaps	adv
+WAWORD	kécfeye	perhaps	adv
+WAWORD	seurmint	surely	adv
+WAWORD	vormint	really	adv
+WAWORD	volti	gladly	adv
+WAWORD	voltî	gladly	adv
+WAWORD	tård	late	adv
+WAWORD	timpe	early	adv
+WAWORD	ayir	yesterday	adv
+WAWORD	dimwin	tomorrow	adv
+WAWORD	ledmwin	the next day	adv
+WAWORD	enute	tonight	adv
+WAWORD	eshonne	together	adv
+WAWORD	ensemble	together	adv
+WAWORD	tertos	all	adv
+WAWORD	tenawete	now and then	adv
+WAWORD	afeye	sometimes	adv
+WAWORD	davance	in advance	adv
+WAWORD	djamåy	never	adv
+WAWORD	comufåt	properly	adv
+WAWORD	comifåt	properly	adv
+WAWORD	åy	yes	adv
+WAWORD	oyi	yes	adv
+WAWORD	ayi	yes	adv
+WAWORD	neni	no	adv
+WAWORD	nonna	no	adv
+WAWORD	edon	isn't it	adv
+WAWORD	don	then	adv
+WAWORD	alons	come on	adv
+WAWORD	bråmint	a lot	adv
+WAWORD	waire	hardly	adv
+WAWORD	kékfeye	perhaps	adv
+WAWORD	purade	rather	adv
+WAWORD	pôrtant	however	adv
+WAWORD	totfwait	completely	adv
+WAWORD	surtout	above all	adv
+WAWORD	copurade	above all	adv
+WAWORD	todroet	straight	adv
+WAWORD	télmint	so	adv
+WAWORD	tél	such	adv
+WAWORD	sifwaitmint	so	adv
+WAWORD	poirtant	however	adv
+WAWORD	aprume	only then	adv
+WAWORD	hay	come on	adv
+WAWORD	â	ah	adv
+WAWORD	hê	hey	adv
+WAWORD	ô	oh	adv
+WAWORD	o	oh	adv
+WAWORD	adié	goodbye	adv
+WAWORD	merci	thank you	adv
+WAWORD	bondjoû	hello	adv
+WAWORD	pô	little	adv
+WAWORD	avou	with	prep
+WAWORD	sins	without	prep
+WAWORD	dins	in	prep
+WAWORD	e	in	prep
+WAWORD	ezès	in the	prep
+WAWORD	so	on	prep
+WAWORD	sol	on the	prep
+WAWORD	sorlon	according to	prep
+WAWORD	dizo	under	prep
+WAWORD	dzo	under	prep
+WAWORD	padzo	under	prep
+WAWORD	padzeu	above	prep
+WAWORD	dizeu	above	prep
+WAWORD	dzeu	above	prep
+WAWORD	po	for	prep
+WAWORD	pol	for the	prep
+WAWORD	por	for	prep
+WAWORD	pa	by	prep
+WAWORD	pal	by the	prep
+WAWORD	på	by the	prep
+WAWORD	pås	by the	prep
+WAWORD	pazès	by the	prep
+WAWORD	viè	towards	prep
+WAWORD	eviè	towards	prep
+WAWORD	dispu	since	prep
+WAWORD	dispoy	since	prep
+WAWORD	did	from	prep
+WAWORD	inte	between	prep
+WAWORD	etur	between	prep
+WAWORD	conte	against	prep
+WAWORD	disconte	against	prep
+WAWORD	asto	against	prep
+WAWORD	astok	against	prep
+WAWORD	dilé	near	prep
+WAWORD	addé	near	prep
+WAWORD	adlé	beside	prep
+WAWORD	emey	among	prep
+WAWORD	åtoû	around	prep
+WAWORD	avå	throughout	prep
+WAWORD	amon	at	prep
+WAWORD	mon	at	prep
+WAWORD	après	after	prep
+WAWORD	divant	before	prep
+WAWORD	padvant	in front of	prep
+WAWORD	djusk'	until	prep
+WAWORD	djusca	until	prep
+WAWORD	disk'	until	prep
+WAWORD	sâf	except	prep
+WAWORD	såf	except	prep
+WAWORD	durant	during	prep
+WAWORD	come	like	prep
+WAWORD	malgré	in spite of	prep
+WAWORD	mågré	in spite of	prep
+WAWORD	puski	since	conj
+WAWORD	cwand	when	conj
+WAWORD	tandi	while	conj
+WAWORD	dismetant	while	conj
+WAWORD	mins	but	conj
+WAWORD	onk	one	pron
+WAWORD	nouk	nobody	pron
+WAWORD	nolu	nobody	pron
+WAWORD	kéconk	someone	pron
+WAWORD	cis	those	pron
+WAWORD	cene	one	pron
+WAWORD	cenes	ones	pron
+WAWORD	lu-minme	himself	pron
+WAWORD	leye-minme	herself	pron
+WAWORD	mi-minme	myself	pron
+WAWORD	zels-minmes	themselves	pron
+WAWORD	tertotes	all	pron
+WAWORD	åk	something	pron
+WAWORD	kéke	some	det
+WAWORD	kékes	a few	det
+WAWORD	sacwants	several	det
+WAWORD	sacwantès	several	det
+WAWORD	ké	what	det
+WAWORD	kéne	what	det
+WAWORD	kés	what	det
+WAWORD	kénès	what	det
+WAWORD	tos	all the	det
+WAWORD	totes	all the	det
+WAWORD	tote	all	det
+WAWORD	tot	all	det
+WAWORD	nou	no	det
+WAWORD	nole	no	det
+WAWORD	deus	two	det
+WAWORD	troes	three	det
+WAPHRASE	d' on côp	suddenly	adv
+WAPHRASE	tot d' on côp	all of a sudden	adv
+WAPHRASE	on côp	once	adv
+WAPHRASE	on côp ki	once	conj
+WAPHRASE	on côp k'	once	conj
+WAPHRASE	tchaeke côp	each time	adv
+WAPHRASE	tchaeke côp ki	every time	conj
+WAPHRASE	tchaeke côp k'	every time	conj
+WAPHRASE	eco on côp	once more	adv
+WAPHRASE	co on côp	once more	adv
+WAPHRASE	co ene feye	once more	adv
+WAPHRASE	ene feye	once	adv
+WAPHRASE	kéke feye	perhaps	adv
+WAPHRASE	kékes feyes	sometimes	adv
+WAPHRASE	des côps	sometimes	adv
+WAPHRASE	des feyes	sometimes	adv
+WAPHRASE	co des côps	sometimes	adv
+WAPHRASE	tos les côps	every time	adv
+WAPHRASE	tos les djoûs	every day	adv
+WAPHRASE	tos les	all the	det
+WAPHRASE	totes les	all the	det
+WAPHRASE	tos les deus	both	adv
+WAPHRASE	totes les deus	both	adv
+WAPHRASE	tot l' monde	everyone	n
+WAPHRASE	tot li monde	everyone	n
+WAPHRASE	tot l' minme	all the same	adv
+WAPHRASE	tot l' tins	all the time	adv
+WAPHRASE	tot li tins	all the time	adv
+WAPHRASE	tot l'	all the	det
+WAPHRASE	tot li	all the	det
+WAPHRASE	tote li	the whole	det
+WAPHRASE	tote l'	the whole	det
+WAPHRASE	tot do long	all along	adv
+WAPHRASE	tot do long di	all along	prep
+WAPHRASE	tot seu	alone	adv
+WAPHRASE	tot droet	straight	adv
+WAPHRASE	tot près	close by	adv
+WAPHRASE	tot près di	close to	prep
+WAPHRASE	tot près d'	close to	prep
+WAPHRASE	tot do minme	all the same	adv
+WAPHRASE	tot a fwait	quite	adv
+WAPHRASE	tot d' shûte	at once	adv
+WAPHRASE	tot-shute	at once	adv
+WAPHRASE	tot fén	very	adv
+WAPHRASE	di tote façon	anyway	adv
+WAPHRASE	di totes manires	anyway	adv
+WAPHRASE	do costé di	towards	prep
+WAPHRASE	do costé d'	towards	prep
+WAPHRASE	do costé	in the direction of	prep
+WAPHRASE	a costé di	beside	prep
+WAPHRASE	a costé d'	beside	prep
+WAPHRASE	a costé	beside	prep
+WAPHRASE	a mitan	half	adv
+WAPHRASE	å mitan di	in the middle of	prep
+WAPHRASE	å mitan d'	in the middle of	prep
+WAPHRASE	å mitan	in the middle of	prep
+WAPHRASE	å dzeu di	above	prep
+WAPHRASE	å dzeu d'	above	prep
+WAPHRASE	å dzeu	above	prep
+WAPHRASE	å dzo di	below	prep
+WAPHRASE	å dzo	below	prep
+WAPHRASE	å dvins	inside	adv
+WAPHRASE	å dvins di	inside	prep
+WAPHRASE	å dvins d'	inside	prep
+WAPHRASE	å dfoû	outside	adv
+WAPHRASE	å dfoû di	outside	prep
+WAPHRASE	å dbout di	at the end of	prep
+WAPHRASE	å dbout	at the end of	prep
+WAPHRASE	å coron di	at the end of	prep
+WAPHRASE	å coron	at the end of	prep
+WAPHRASE	å boird di	on the edge of	prep
+WAPHRASE	å boird d'	on the edge of	prep
+WAPHRASE	å boird	on the edge of	prep
+WAPHRASE	å long	long	adv
+WAPHRASE	å long di	along	prep
+WAPHRASE	al copete di	at the top of	prep
+WAPHRASE	al copete d'	at the top of	prep
+WAPHRASE	al copete	at the top of	prep
+WAPHRASE	al valêye	down	adv
+WAPHRASE	al valêye di	down	prep
+WAPHRASE	al tere	on the ground	adv
+WAPHRASE	al fén	finally	adv
+WAPHRASE	al fén di	at the end of	prep
+WAPHRASE	al fén des féns	in the very end	adv
+WAPHRASE	al plaece di	instead of	prep
+WAPHRASE	al plaece d'	instead of	prep
+WAPHRASE	al nute	at night	adv
+WAPHRASE	al vesprêye	in the evening	adv
+WAPHRASE	å matén	in the morning	adv
+WAPHRASE	al matinêye	in the morning	adv
+WAPHRASE	å long des djoûs	day after day	adv
+WAPHRASE	å moumint k'	just as	conj
+WAPHRASE	å moumint ki	just as	conj
+WAPHRASE	sol moumint	at that moment	adv
+WAPHRASE	sol tins ki	while	conj
+WAPHRASE	sol tins k'	while	conj
+WAPHRASE	do tins ki	while	conj
+WAPHRASE	do tins k'	while	conj
+WAPHRASE	do tins	during	prep
+WAPHRASE	dismetant ki	while	conj
+WAPHRASE	dismetant k'	while	conj
+WAPHRASE	dismetant ç' tins la	meanwhile	adv
+WAPHRASE	tins ki	while	conj
+WAPHRASE	tins k'	while	conj
+WAPHRASE	distins ki	while	conj
+WAPHRASE	tandi ki	while	conj
+WAPHRASE	tandi k'	while	conj
+WAPHRASE	disk' a tant ki	until	conj
+WAPHRASE	djusk' a tant ki	until	conj
+WAPHRASE	djusk' a tant k'	until	conj
+WAPHRASE	djusk' a	as far as	prep
+WAPHRASE	djusk' å	up to the	det
+WAPHRASE	djusk' al	up to the	det
+WAPHRASE	djusk' ås	up to the	det
+WAPHRASE	djusk' adon	until then	adv
+WAPHRASE	djusk' asteure	until now	adv
+WAPHRASE	divant ki	before	conj
+WAPHRASE	divant k'	before	conj
+WAPHRASE	divant di	before	prep
+WAPHRASE	dvant ki	before	conj
+WAPHRASE	après ki	after	conj
+WAPHRASE	après k'	after	conj
+WAPHRASE	après çoula	after that	adv
+WAPHRASE	après ça	after that	adv
+WAPHRASE	dispu ki	since	conj
+WAPHRASE	dispu k'	since	conj
+WAPHRASE	dispoy ki	since	conj
+WAPHRASE	bén ki	although	conj
+WAPHRASE	bén k'	although	conj
+WAPHRASE	eco bén ki	luckily	adv
+WAPHRASE	eco bén k'	luckily	adv
+WAPHRASE	co bén ki	luckily	adv
+WAPHRASE	co bén k'	luckily	adv
+WAPHRASE	la co bén k'	luckily	adv
+WAPHRASE	la co bén ki	luckily	adv
+WAPHRASE	sins ki	without	conj
+WAPHRASE	sins k'	without	conj
+WAPHRASE	po ki	so that	conj
+WAPHRASE	po k'	so that	conj
+WAPHRASE	di manire ki	so that	conj
+WAPHRASE	di manire k'	so that	conj
+WAPHRASE	ça fwait ki	so	conj
+WAPHRASE	ça fwait k'	so	conj
+WAPHRASE	si bén ki	so that	conj
+WAPHRASE	si bén k'	so that	conj
+WAPHRASE	a mzeure ki	as	conj
+WAPHRASE	a mzeure k'	as	conj
+WAPHRASE	paski	because	conj
+WAPHRASE	pask'	because	conj
+WAPHRASE	come si	as if	conj
+WAPHRASE	come s'	as if	conj
+WAPHRASE	minme si	even if	conj
+WAPHRASE	minme s'	even if	conj
+WAPHRASE	si rade ki	as soon as	conj
+WAPHRASE	si rade k'	as soon as	conj
+WAPHRASE	ossi rade ki	as soon as	conj
+WAPHRASE	ossi vite ki	as soon as	conj
+WAPHRASE	oudon-bén	or else	conj
+WAPHRASE	oudon bén	or else	conj
+WAPHRASE	u bén	or else	conj
+WAPHRASE	ou bén	or else	conj
+WAPHRASE	pa dvant	in front of	prep
+WAPHRASE	pa drî	behind	prep
+WAPHRASE	pa dzo	under	prep
+WAPHRASE	pa dzeu	over	prep
+WAPHRASE	padvant	in front of	prep
+WAPHRASE	padrî	behind	prep
+WAPHRASE	di dvins	from inside	prep
+WAPHRASE	di drî	from behind	prep
+WAPHRASE	di dzo	from under	prep
+WAPHRASE	foû di	out of	prep
+WAPHRASE	foû d'	out of	prep
+WAPHRASE	foû des	out of the	det
+WAPHRASE	foû do	out of the	det
+WAPHRASE	foû del	out of the	det
+WAPHRASE	åtoû di	around	prep
+WAPHRASE	åtoû d'	around	prep
+WAPHRASE	åtoû	around	prep
+WAPHRASE	dilé di	near	prep
+WAPHRASE	houte di	through	prep
+WAPHRASE	houte d'	through	prep
+WAPHRASE	asto di	against	prep
+WAPHRASE	asto d'	against	prep
+WAPHRASE	asto	against	prep
+WAPHRASE	copurade ki	all the more so as	conj
+WAPHRASE	pår e pår	through and through	adv
+WAPHRASE	li purmî	the first	n
+WAPHRASE	ene miete	a little	adv
+WAPHRASE	ene pitite miete	a little	adv
+WAPHRASE	ene miete di	a little	det
+WAPHRASE	ene miete d'	a little	det
+WAPHRASE	on pô	a little	adv
+WAPHRASE	on pô di	a little	det
+WAPHRASE	on pô d'	a little	det
+WAPHRASE	on ptit pô	a little	adv
+WAPHRASE	ene sakî	someone	n
+WAPHRASE	ene saquî	someone	n
+WAPHRASE	ene sacwè	something	n
+WAPHRASE	ene sacwè d' ôte	something else	n
+WAPHRASE	åk	something	n
+WAPHRASE	ôte tchôze	something else	n
+WAPHRASE	ôte pårt	elsewhere	adv
+WAPHRASE	nole pårt	nowhere	adv
+WAPHRASE	ene pårt	somewhere	adv
+WAPHRASE	kéke pårt	somewhere	adv
+WAPHRASE	on moumint	for a moment	adv
+WAPHRASE	ene hapêye	for a while	adv
+WAPHRASE	ene hapêye après	a while later	adv
+WAPHRASE	on boket di	a piece of	det
+WAPHRASE	on boket d'	a piece of	det
+WAPHRASE	ene sôre di	a kind of	det
+WAPHRASE	ene sôre d'	a kind of	det
+WAPHRASE	ene masse di	a lot of	det
+WAPHRASE	ene masse d'	a lot of	det
+WAPHRASE	bråmint des	many	det
+WAPHRASE	bråmint di	a lot of	det
+WAPHRASE	bråmint d'	a lot of	det
+WAPHRASE	bråmint pus	much more	adv
+WAPHRASE	trop di	too much	det
+WAPHRASE	trop d'	too much	det
+WAPHRASE	assez di	enough	det
+WAPHRASE	assez d'	enough	det
+WAPHRASE	tant di	so much	det
+WAPHRASE	tant d'	so much	det
+WAPHRASE	ostant di	as much	det
+WAPHRASE	pus di	more	det
+WAPHRASE	pus d'	more	det
+WAPHRASE	di pus	more	adv
+WAPHRASE	d' pus	more	adv
+WAPHRASE	di moens	less	adv
+WAPHRASE	li pus	the most	adv
+WAPHRASE	l' pus	the most	adv
+WAPHRASE	les pus	the most	adv
+WAPHRASE	å pus	at most	adv
+WAPHRASE	å moens	at least	adv
+WAPHRASE	po l' moens	at least	adv
+WAPHRASE	pol moens	at least	adv
+WAPHRASE	nén minme	not even	adv
+WAPHRASE	minme nén	not even	adv
+WAPHRASE	nén lon	not far	adv
+WAPHRASE	nén lon di	not far from	prep
+WAPHRASE	nén lon d'	not far from	prep
+WAPHRASE	lon erî	far away	adv
+WAPHRASE	bén seur	of course	adv
+WAPHRASE	bén sûr	of course	adv
+WAPHRASE	sins manke	without fail	adv
+WAPHRASE	vo l' la	there he is	adv
+WAPHRASE	vo les la	there they are	adv
+WAPHRASE	vo la	there is	adv
+WAPHRASE	vola	there is	adv
+WAPHRASE	vo ci	here is	adv
+WAPHRASE	voci	here is	adv
+WAPHRASE	nos vola	here we are	adv
+WAPHRASE	evoye	away	adv
+WAPHRASE	å lådje	wide open	adv
+WAPHRASE	a l' ouxh	outside	adv
+WAPHRASE	di l' ôte costé di	on the other side of	prep
+WAPHRASE	di l' ôte costé d'	on the other side of	prep
+WAPHRASE	di l' ôte	on the other	adv
+WAPHRASE	d' on costé	on one side	adv
+WAPHRASE	di ç' costé ci	on this side	adv
+WAPHRASE	di ç' costé la	on that side	adv
+WAPHRASE	onk après l' ôte	one after the other	adv
+WAPHRASE	ene après l' ôte	one after the other	adv
+WAPHRASE	l' onk après l' ôte	one after the other	adv
+WAPHRASE	onk a onk	one by one	adv
+WAPHRASE	l' ôte djoû	the other day	adv
+WAPHRASE	li djoû d' après	the next day	adv
+WAPHRASE	a ç' moumint la	at that moment	adv
+WAPHRASE	ç' moumint la	that moment	n
+WAPHRASE	ç' côp ci	this time	adv
+WAPHRASE	ci côp ci	this time	adv
+WAPHRASE	ç' côp la	that time	adv
+WAPHRASE	ci nute la	that night	adv
+WAPHRASE	ciste anêye la	that year	adv
+WAPHRASE	a pô près	roughly	adv
+WAPHRASE	a poenne	hardly	adv
+WAPHRASE	a rén	for nothing	adv
+WAPHRASE	di rén	you're welcome	adv
+WAPHRASE	po rén	for nothing	adv
+WAPHRASE	rén do tot	nothing at all	adv
+WAPHRASE	nén do tot	not at all	adv
+WAPHRASE	di sôre ki	so that	conj
+WAPHRASE	d' abôrd	then	adv
+WAPHRASE	d' abôrd ki	since	conj
+WAPHRASE	d' aboird	first	adv
+WAPHRASE	to d' aboird	first of all	adv
+WAPHRASE	la minme	right there	adv
+WAPHRASE	la k'	where	conj
+WAPHRASE	la ki	where	conj
+WAPHRASE	la ddins	in there	adv
+WAPHRASE	la-ddins	in there	adv
+WAPHRASE	la-dsu	on that	adv
+WAPHRASE	la dsu	on that	adv
+WAPHRASE	la-hôt	up there	adv
+WAPHRASE	la-hôts	up there	adv
+WAPHRASE	la-minme	right there	adv
+WAPHRASE	la-djus	down there	adv
+WAPHRASE	e l' air	in the air	adv
+WAPHRASE	a ptits côps	little by little	adv
+WAPHRASE	pô a pô	little by little	adv
+WAPHRASE	a tchivå so	astride	prep
+WAPHRASE	å fwait	by the way	adv
+WAPHRASE	å contraire	on the contrary	adv
+WAPHRASE	po lu	for him	adv
+WAPHRASE	po leye	for her	adv
+WAPHRASE	fårè	will have to	v
+WAPHRASE	s' i vs plait	please	adv
+WAPHRASE	si vs plait	please	adv
+WAPHRASE	s' i vs plaît	please	adv
+WAPHRASE	si vos plait	please	adv
+WAPHRASE	çou ki	what	rel
+WAPHRASE	nerén	either	adv
+WAPHRASE	mins nerén	however	adv
+WAPHRASE	minme	even	adv
+WAPHRASE	li minme	the same	det
+WAPHRASE	l' minme	the same	det
+WAPHRASE	les minmes	the same	det
+WAPHRASE	l' ôte	the other	det
+WAPHRASE	les ôtes	the others	n
+WAPHRASE	èn ôte	another	det
+WAPHRASE	ene ôte	another	det
+WAPHRASE	on-z-ôte	another	det
+WAPHRASE	d' ôtes	other	det
+WAPHRASE	ds ôtes	others	n
+WAPHRASE	des ôtes	others	n
+WAPHRASE	tot çou	all	det
+WAPHRASE	tot ça	all that	n
+WAPHRASE	tot çoula	all that	n
+WAPHRASE	tot ç' ki	everything that	det
+WAPHRASE	tot çou ki	everything that	det
+WAPHRASE	tot çou k'	everything	det
+WAPHRASE	tant k' a	as for	prep
+WAPHRASE	tant k' å	as for the	det
+WAPHRASE	tant ki	as long as	conj
+WAPHRASE	tant k'	as long as	conj
+WAPHRASE	sins dote	probably	adv
+WAPHRASE	sins pus	without any more	adv
+WAPHRASE	po-z è fini	at last	adv
+WAPHRASE	po fini	in the end	adv
+WAPHRASE	po cmincî	to begin with	adv
+WAPHRASE	å cmince	at first	adv
+WAPHRASE	å cminçmint	at first	adv
+WAPHRASE	å cminçmint di	at the beginning of	prep
+WAPHRASE	do côp	as a result	adv
+WAPHRASE	do minme côp	at the same time	adv
+WAPHRASE	d' ossu lon	as far	adv
+WAPHRASE	pa côp	sometimes	adv
+WAPHRASE	tenawete	now and then	adv
+WAPHRASE	tos costés	everywhere	adv
+WAPHRASE	di tos les costés	on all sides	adv
+WAPHRASE	di tos costés	on all sides	adv
+WAPHRASE	å lon	in the distance	adv
+WAPHRASE	di lon	from afar	adv
+WAPHRASE	å pus abeye	as fast as possible	adv
+WAPHRASE	å pus vite	as fast as possible	adv
+WAPHRASE	pus rade	sooner	adv
+WAPHRASE	pus tård	later	adv
+WAPHRASE	pus lon	further	adv
+WAPHRASE	pus près	closer	adv
+WAPHRASE	pus hôt	higher	adv
+WAPHRASE	pus bas	lower	adv
+WAPHRASE	pus ki	more than	adv
+WAPHRASE	eures å long	for hours	adv
+WAPHRASE	å pî di	at the foot of	prep
+WAPHRASE	å pî d'	at the foot of	prep
+WAPHRASE	å pî	at the foot of	prep
+WAPHRASE	dizo l' brès	under his arm	adv
+WAPHRASE	so pî	standing	adv
+WAPHRASE	a môde di	like	prep
+WAPHRASE	dedja	already	adv
+WAPHRASE	di timps in timps	from time to time	adv
+WAPHRASE	di tenawete	now and then	adv
+WAPHRASE	å bén	well	adv
+WAPHRASE	et bén	well	adv
+WAPHRASE	ebén	well	adv
+WAPHRASE	eh bén	well	adv
+WAPHRASE	tén	well	adv
+WAPHRASE	don	then	adv
+WAPHRASE	nonna	no	adv
+WAPHRASE	nole façon	no way	adv
+WAPHRASE	gråce a	thanks to	prep
+WAPHRASE	al cawete	in a row	adv
+WAPHRASE	sol fén	towards the end	adv
+WAPHRASE	sol tchamp	at once	adv
+WAPHRASE	so l' tins	meanwhile	adv
+WAPHRASE	amon lu	at his home	adv
+WAPHRASE	e s' måjhon	at home	adv
+WAVERB	etinde	hear
+WAVERB	saetchî	pull
+WAVERB	moussî	go in
+WAVERB	leyî	let
+WAVERB	waitî	look
+WAVERB	riwaitî	look at
+WAVERB	loukî	look at
+WAVERB	monter	go up
+WAVERB	sondjî	think
+WAVERB	tuzer	think
+WAVERB	dischinde	go down
+WAVERB	tourner	turn
+WAVERB	ritourner	turn round
+WAVERB	ataker	begin
+WAVERB	tini	hold
+WAVERB	ritini	hold back
+WAVERB	fini	finish
+WAVERB	rimpli	fill
+WAVERB	avizer	notice
+WAVERB	arester	stop
+WAVERB	s'arester	stop
+WAVERB	candjî	change
+WAVERB	mete	put
+WAVERB	djåzer	talk
+WAVERB	cåzer	talk
+WAVERB	sinte	feel
+WAVERB	sinti	feel
+WAVERB	poirter	carry
+WAVERB	aspoyî	lean
+WAVERB	tchôkî	push
+WAVERB	baxhî	lower
+WAVERB	cori	run
+WAVERB	shure	follow
+WAVERB	wangnî	win
+WAVERB	coûtchî	lay
+WAVERB	drovi	open
+WAVERB	clôre	close
+WAVERB	dire	say
+WAVERB	dimander	ask
+WAVERB	responde	answer
+WAVERB	criyî	shout
+WAVERB	tchanter	sing
+WAVERB	prinde	take
+WAVERB	riprinde	take again
+WAVERB	diner	give
+WAVERB	aveur	have
+WAVERB	awè	have
+WAVERB	esse	be
+WAVERB	aler	go
+WAVERB	raler	go back
+WAVERB	eraler	go back
+WAVERB	endaler	go away
+WAVERB	vini	come
+WAVERB	rivni	come back
+WAVERB	ariver	arrive
+WAVERB	rexhe	go out
+WAVERB	sôrti	go out
+WAVERB	moenner	lead
+WAVERB	ramoenner	bring back
+WAVERB	amoenner	bring
+WAVERB	apoirter	bring
+WAVERB	evoyî	send
+WAVERB	cweri	look for
+WAVERB	trover	find
+WAVERB	ritrover	find again
+WAVERB	piede	lose
+WAVERB	catchî	hide
+WAVERB	magnî	eat
+WAVERB	boere	drink
+WAVERB	cure	cook
+WAVERB	doirmi	sleep
+WAVERB	dispierter	wake
+WAVERB	rire	laugh
+WAVERB	sorire	smile
+WAVERB	plorer	cry
+WAVERB	tchoûler	cry
+WAVERB	bodjî	move
+WAVERB	boudjî	move
+WAVERB	hossî	shake
+WAVERB	scheure	shake
+WAVERB	toumer	fall
+WAVERB	tchaire	fall
+WAVERB	broker	rush
+WAVERB	potchî	jump
+WAVERB	voler	fly
+WAVERB	naivyî	swim
+WAVERB	djouwer	play
+WAVERB	ovrer	work
+WAVERB	bouter	work
+WAVERB	wårder	keep
+WAVERB	ratinde	wait for
+WAVERB	atinde	wait for
+WAVERB	sawè	know
+WAVERB	saveur	know
+WAVERB	conoxhe	know
+WAVERB	kinoxhe	know
+WAVERB	comprinde	understand
+WAVERB	croere	believe
+WAVERB	pinser	think
+WAVERB	voleur	want
+WAVERB	poleur	can
+WAVERB	diveur	have to
+WAVERB	oizeur	dare
+WAVERB	oyi	hear
+WAVERB	ôre	hear
+WAVERB	vey	see
+WAVERB	vir	see
+WAVERB	scrire	write
+WAVERB	sicrire	write
+WAVERB	lére	read
+WAVERB	aprinde	learn
+WAVERB	sovni	remember
+WAVERB	rovyî	forget
+WAVERB	bouxhî	knock
+WAVERB	bate	beat
+WAVERB	côper	cut
+WAVERB	sketer	break
+WAVERB	casser	break
+WAVERB	loyî	tie
+WAVERB	disloyî	untie
+WAVERB	fråchî	break
+WAVERB	pinde	hang
+WAVERB	mori	die
+WAVERB	crever	die
+WAVERB	viker	live
+WAVERB	lodjî	lodge
+WAVERB	tchessî	chase
+WAVERB	hertchî	drag
+WAVERB	rôler	roll
+WAVERB	tourniker	spin
+WAVERB	rider	slide
+WAVERB	fumer	smoke
+WAVERB	xhufler	whistle
+WAVERB	souner	ring
+WAVERB	houkî	call
+WAVERB	payî	pay
+WAVERB	vinde	sell
+WAVERB	atchter	buy
+WAVERB	coster	cost
+WAVERB	valeur	be worth
+WAVERB	fåleur	be necessary
+WAVERB	shonner	seem
+WAVERB	sorprinde	surprise
+WAVERB	inmer	like
+WAVERB	haeyî	hate
+WAVERB	wazu	dare
+WAVERB	assîr	sit
+WAVERB	ashir	sit down
+WAVERB	astamper	stand up
+WAVERB	lever	raise
+WAVERB	tchôfer	heat
+WAVERB	aloumer	light
+WAVERB	distinde	put out
+WAVERB	froter	rub
+WAVERB	netyî	clean
+WAVERB	låver	wash
+WAVERB	ripoizer	rest
+WAVERB	dismoussî	undress
+WAVERB	rimouwer	move
+WAVERB	mouwer	move
+WAVERB	rabaxhî	lower
+WAVERB	avanci	move forward
+WAVERB	avancî	move forward
+WAVERB	riculer	step back
+WAVERB	ricmincî	start again
+WAVERB	kimincî	begin
+WAVERB	cominci	begin
+WAVERB	rimete	put back
+WAVERB	sayî	try
+WAVERB	aidî	help
+WAVERB	diveni	become
+WAVERB	divni	become
+WAVERB	rinde	give back
+WAVERB	xhorbi	wipe
+WAVERB	schoûter	listen to
+WAVERB	rissaetchî	pull back
+WAVERB	atraper	catch
+WAVERB	acsure	catch up with
+WAVERB	rascode	pick up
+WAVERB	ramasser	pick up
+WAVERB	djeter	throw
+WAVERB	diswalper	unfold
+WAVERB	sitinde	stretch out
+WAVERB	ployî	bend
+WAVERB	clintchî	bow
+WAVERB	pårler	talk
+WAVERB	consinti	consent
+WAVERB	acertiner	assure
+WAVERB	esplikî	explain
+WAVERB	raconter	tell
+WAVERB	conter	tell
+WAVERB	aconter	tell
+WAVERB	djurer	swear
+WAVERB	fåtriker	make
+WAVERB	basti	build
+WAVERB	disfé	undo
+WAVERB	sofri	suffer
+WAVERB	soufler	blow
+WAVERB	shofler	blow
+WAREFL	lever	get up
+WAREFL	coûtchî	lie down
+WAREFL	astamper	stand up
+WAREFL	ashir	sit down
+WAREFL	ripoizer	rest
+WAREFL	arester	stop
+WAREFL	serer	close
+WAREFL	tourner	turn
+WAREFL	ritourner	turn round
+WAREFL	moussî	get dressed
+WAREFL	dispierter	wake up
+WAREFL	sovni	remember
+WAREFL	rovyî	forget oneself
+WAREFL	tere	fall silent
+WAREFL	taire	fall silent
+WAREFL	passer	happen
+WAREFL	sinti	feel
+WAREFL	aspoyî	lean
+WAREFL	sawè	be known
+WAREFL	catchî	hide
+WAREFL	aprepyî	come closer
+WAREFL	dispaitchî	hurry
+WAREFL	dimander	wonder
+WAREFL	sitinde	stretch
+WAREFL	abaxhî	bend down
+WAREFL	clintchî	bend down
+WAREFL	rimete	start again
+WAREFL	lomer	be called
+WAREFL	houkî	be called
+WAREFL	brouyî	be mistaken
+WAREFL	tromper	be mistaken
+WAREFL	candjî	change
+WAREFL	bodjî	move
+WAREFL	pinser	think
+WAREFL	disloyî	come undone
+WAREFL	etinde	agree
+WAREFL	roter	walk
+WAFORM	vineut	vini	impf	2
+WAFORM	vineu	vini	impf	0
+WAFORM	vnént	vini	impf	5
+WAFORM	vinént	vini	impf	5
+WAFORM	tineut	tini	impf	2
+WAFORM	tneut	tini	impf	2
+WAFORM	tinént	tini	impf	5
+WAFORM	tnént	tini	impf	5
+WAFORM	dveut	diveur	impf	2
+WAFORM	diveut	diveur	impf	2
+WAFORM	dveu	diveur	impf	0
+WAFORM	dvént	diveur	impf	5
+WAFORM	divént	diveur	impf	5
+WAFORM	duvrè	diveur	fut	2
+WAFORM	duvreut	diveur	cond	2
+WAFORM	duvroz	diveur	fut	4
+WAFORM	dvreut	diveur	cond	2
+WAFORM	oyeut	ôre	impf	2
+WAFORM	oyeu	ôre	impf	0
+WAFORM	oyént	ôre	impf	5
+WAFORM	ôt	ôre	pres	2
+WAFORM	ô	ôre	pres	0
+WAFORM	oyou	ôre	pp	-1
+WAFORM	voeyeut	vey	impf	2
+WAFORM	voeyeu	vey	impf	0
+WAFORM	voeyént	vey	impf	5
+WAFORM	vieroz	vey	fut	4
+WAFORM	vierè	vey	fut	2
+WAFORM	purdeut	prinde	impf	2
+WAFORM	purdeu	prinde	impf	0
+WAFORM	purdént	prinde	impf	5
+WAFORM	purdoz	prinde	pres	4
+WAFORM	purdans	prinde	pres	3
+WAFORM	purdèt	prinde	pres	5
+WAFORM	purdant	prinde	ger	-1
+WAFORM	compurdoz	comprinde	pres	4
+WAFORM	compurdeut	comprinde	impf	2
+WAFORM	compurdeu	comprinde	impf	0
+WAFORM	apurdeut	aprinde	impf	2
+WAFORM	rpurdeut	riprinde	impf	2
+WAFORM	djhoz	dire	pres	4
+WAFORM	dijhoz	dire	pres	4
+WAFORM	djheut	dire	impf	2
+WAFORM	djheu	dire	impf	0
+WAFORM	djhént	dire	impf	5
+WAFORM	dijhént	dire	impf	5
+WAFORM	djhans	dire	pres	3
+WAFORM	djhant	dire	ger	-1
+WAFORM	dijhant	dire	ger	-1
+WAFORM	fijhoz	fé	pres	4
+WAFORM	fjhoz	fé	pres	4
+WAFORM	fjheu	fé	impf	0
+WAFORM	fjheut	fé	impf	2
+WAFORM	fjhént	fé	impf	5
+WAFORM	fijhént	fé	impf	5
+WAFORM	fjhant	fé	ger	-1
+WAFORM	fjhans	fé	pres	3
+WAFORM	fjhèt	fé	pres	5
+WAFORM	oizou	oizeur	pp	-1
+WAFORM	oizreu	oizeur	cond	0
+WAFORM	oizéve	oizeur	impf	2
+WAFORM	aléve	aler	impf	2
+WAFORM	alént	aler	impf	5
+WAFORM	vont	aler	pres	5
+WAFORM	tchait	tchaire	pres	2
+WAFORM	tcheyou	tchaire	pp	-1
+WAFORM	tcheyeut	tchaire	impf	2
+WAFORM	tcheyèt	tchaire	pres	5
+WAFORM	croeyoz	croere	pres	4
+WAFORM	croeyeut	croere	impf	2
+WAFORM	croeyeu	croere	impf	0
+WAFORM	cnoxheut	kinoxhe	impf	2
+WAFORM	cnoxhe	kinoxhe	pres	2
+WAFORM	cnoxhou	kinoxhe	pp	-1
+WAFORM	conoxheut	kinoxhe	impf	2
+WAFORM	cdujheut	kidure	impf	2
+WAFORM	dit	dire	pp	-1
+WAFORM	dit	dire	pres	2
+WAFORM	rçû	riçure	pp	-1
+WAFORM	riçû	riçure	pp	-1
+WAFORM	parvinou	parvini	pp	-1
+WAFORM	dvou	diveur	pp	-1
+WAFORM	falou	fåleur	pp	-1
+WAFORM	stî	esse	pp	-1
+WAFORM	yeu	aveur	pp	-1
+WAFORM	yåve	aveur	subj	2
+WAFORM	eut	aveur	past	2
+WAFORM	fourît	esse	past	5
+WAFORM	fourit	esse	past	2
+WAFORM	fourént	esse	past	5
+WAFORM	metou	mete	pp	-1
+WAFORM	metowe	mete	pp	-1
+WAFORM	rmetou	rimete	pp	-1
+WAFORM	ratneut	ritini	impf	2
+WAFORM	ratinou	ritini	pp	-1
+WAFORM	acorou	acori	pp	-1
+WAFORM	corou	cori	pp	-1
+WAFORM	coreut	cori	impf	2
+WAFORM	corént	cori	impf	5
+WAFORM	recorou	recori	pp	-1
+WAFORM	shuveut	shure	impf	2
+WAFORM	shuvou	shure	pp	-1
+WAFORM	shuvént	shure	impf	5
+WAFORM	xhorbou	xhorbi	pp	-1
+WAFORM	rexheut	rexhe	impf	2
+WAFORM	sôrteut	sôrti	impf	2
+WAFORM	lét	lére	pres	2
+WAFORM	lijheut	lére	impf	2
+WAFORM	scrijheut	sicrire	impf	2
+WAFORM	respondeut	responde	impf	2
+WAFORM	respondou	responde	pp	-1
+WAFORM	rprind	riprinde	pres	2
+WAFORM	prind	prinde	pres	2
+WAFORM	prinda	prinde	past	2
+WAFORM	sint	sinti	pres	2
+WAFORM	sinteut	sinti	impf	2
+WAFORM	crexheut	crexhe	impf	2
+WAFORM	disparexheut	disparexhe	impf	2
+WAFORM	disparexhou	disparexhe	pp	-1
+WAFORM	evont	aler	pres	5
+WAFORM	sereut	esse	cond	2
+WAFORM	sereu	esse	cond	0
+WAFORM	serént	esse	cond	5
+WAFORM	åreu	aveur	cond	0
+WAFORM	åreut	aveur	cond	2
+WAFORM	årént	aveur	cond	5
+WAFORM	årè	aveur	fut	2
+WAFORM	åroz	aveur	fut	4
+WAFORM	dizeut	dire	impf	2
+WAFORM	pout	poleur	pres	2
+WAFORM	polant	poleur	ger	-1
+WAFORM	poloz	poleur	pres	4
+WAFORM	poleut	poleur	impf	2
+WAFORM	poleu	poleur	impf	0
+WAFORM	polént	poleur	impf	5
+WAFORM	pôrè	poleur	fut	2
+WAFORM	pôreut	poleur	cond	2
+WAFORM	pôreu	poleur	cond	0
+WAFORM	pôrént	poleur	cond	5
+WAFORM	voleut	voleur	impf	2
+WAFORM	voleu	voleur	impf	0
+WAFORM	volént	voleur	impf	5
+WAFORM	vôreut	voleur	cond	2
+WAFORM	vôreu	voleur	cond	0
+WAFORM	vôroz	voleur	fut	4
+WAFORM	saveut	saveur	impf	2
+WAFORM	saveu	saveur	impf	0
+WAFORM	savént	saveur	impf	5
+WAFORM	såreut	saveur	cond	2
+WAFORM	sårè	saveur	fut	2
+WAFORM	såroz	saveur	fut	4
+WAPHRASE	l' ci	the one	n
+WAPHRASE	li ci	the one	n
+WAPHRASE	li cene	the one	n
+WAPHRASE	l' cene	the one	n
+WAPHRASE	les cis	those	n
+WAPHRASE	li ci ki	the one who	rel
+WAPHRASE	l' ci ki	the one who	rel
+WAPHRASE	les cis ki	those who	rel
+WAPHRASE	åk di	something	n
+WAPHRASE	åk d'	something	n
+WAPHRASE	ene sacwè di	something	n
+WAPHRASE	ene sacwè d'	something	n
+WAPHRASE	rén di	nothing	n
+WAPHRASE	rén d'	nothing	n
+WAPHRASE	rén d' ôte	nothing else	n
+WAPHRASE	disconte di	against	prep
+WAPHRASE	disconte d'	against	prep
+WAPHRASE	conte di	against	prep
+WAPHRASE	hôtès duves	Hautes Duves	n
+WAPHRASE	ni vs fjhoz nén tant	don't worry so much	adv
+WAPHRASE	ni vs e fjhoz nén	don't worry	adv
+WAPHRASE	ni vs e fjhoz nén tant	don't worry so much	adv
+WAPHRASE	dispoy ene tchoke	for a good while	adv
+WAPHRASE	dispu ene tchoke	for a good while	adv
+WAPHRASE	ene tchoke	a while	adv
+WAPHRASE	c' est l' vraiy	that's true	adv
+WAPHRASE	di dzeu	above	adv
+WAPHRASE	do dzo	lower	a
+WAPHRASE	å pô près	roughly	adv
+WAPHRASE	a pårt	apart from	prep
+WAPHRASE	a pårt ça	apart from that	adv
+WAPHRASE	nén co	not yet	adv
+WAPHRASE	et cetera	etc.	adv
+WAPHRASE	dji vos l' di	I tell you	adv
+IDIOM	aveur froed	be cold
+IDIOM	awè froed	be cold
+IDIOM	aveur sogne	be afraid
+IDIOM	awè sogne	be afraid
+IDIOM	aveur tchôd	be hot
+IDIOM	aveur tchance	be lucky
+IDIOM	aveur råjhon	be right
+IDIOM	aveur råjhe	be right
+IDIOM	aveur toirt	be wrong
+IDIOM	aveur li tins	have time
+IDIOM	aveur l' tins	have time
+IDIOM	aveur l' air	seem
+IDIOM	aveur li air	seem
+IDIOM	aveur mezåjhe	need
+IDIOM	aveur mezåjhe di	need
+IDIOM	aveur mezåjhe d'	need
+IDIOM	aveur dandjî di	need
+IDIOM	aveur dandjî d'	need
+IDIOM	aveur bon	enjoy oneself
+IDIOM	fé atincion	pay attention
+IDIOM	fé shonnance	pretend
+IDIOM	fé on toû	go for a walk
+IDIOM	fé sogne	frighten
+IDIOM	fé peu	frighten
+IDIOM	aveur fiyate	trust
+IDIOM	vini a coron	manage
+IDIOM	mete å djoû	bring to light
+IDIOM	prinde l' tins	take the time
+IDIOM	taper foû	throw out
+IDIOM	taper å lådje	fling open
+IDIOM	esse e route	be on the way
+IDIOM	taper on côp d' ouy	take a glance
+IDIOM	diner on côp d' ouy	glance
+IDIOM	aler cweri	fetch
+IDIOM	vini cweri	fetch
+WAFORM	lairè	leyî	fut	0
+WAFORM	lairè	leyî	fut	2
+WAFORM	lairans	leyî	fut	3
+WAFORM	lairoz	leyî	fut	4
+WAFORM	lairont	leyî	fut	5
+WAFORM	laireut	leyî	cond	2
+WAFORM	brait	braire	pres	2
+WAFORM	brait	braire	pp	-1
+WAFORM	breyeut	braire	impf	2
+WAFORM	fijheut	fé	impf	2
+WAFORM	fijheu	fé	impf	0
+WAFORM	fjhéve	fé	impf	2
+WAFORM	oizeut	oizeur	impf	2
+WAFORM	oizeu	oizeur	impf	0
+WAFORM	oizént	oizeur	impf	5
+WAFORM	sieve	siervi	pres	2
+WAFORM	estez	esse	pres	4
+WAFORM	tinoz	tini	pres	4
+WAFORM	vinoz	vini	pres	4
+WAFORM	vnoz	vini	pres	4
+WAFORM	shure	shure	inf	-1
+WAFORM	parvini	parvini	inf	-1
+WAFORM	parvint	parvini	pres	2
+WAFORM	parvneut	parvini	impf	2
+WAFORM	convént	convini	pres	2
+WAFORM	rcloyou	riclôre	pp	-1
+WAFORM	clôs	clôre	pp	-1
+WAFORM	covrou	covri	pp	-1
+WAFORM	drovou	drovi	pp	-1
+WAFORM	drovowe	drovi	pp	-1
+WAFORM	oveut	ovri	impf	2
+WAFORM	drovéve	drovi	impf	2
+WAFORM	drovieut	drovi	impf	2
+WAFORM	ténreut	tini	cond	2
+WAFORM	tenrè	tini	fut	2
+WAFORM	tént	tini	pres	2
+WAFORM	vénreut	vini	cond	2
+WAFORM	vénrè	vini	fut	2
+WAFORM	ploût	ploure	pres	2
+WAFORM	ploveut	ploure	impf	2
+WAFORM	rapris	riprinde	pp	-1
+WAFORM	rpris	riprinde	pp	-1
+WAFORM	pris	prinde	pp	-1
+WAFORM	prin	prinde	pp	-1
+WAFORM	apris	aprinde	pp	-1
+WAFORM	compris	comprinde	pp	-1
+WAFORM	copris	comprinde	pp	-1
+WAFORM	apurdou	aprinde	pp	-1
+WAFORM	oyans	ôre	pres	3
+WAFORM	oyoz	ôre	pres	4
+WAFORM	oyant	ôre	ger	-1
+WAFORM	veyoz	vey	pres	4
+WAFORM	veyans	vey	pres	3
+WAFORM	veyant	vey	ger	-1
+WAFORM	veyou	vey	pp	-1
+WAFORM	veyowe	vey	pp	-1
+WAFORM	doet	diveur	pres	2
+WAFORM	doet	diveur	pres	0
+WAFORM	dvans	diveur	pres	3
+WAFORM	dvoz	diveur	pres	4
+WAFORM	divoz	diveur	pres	4
+WAFORM	divèt	diveur	pres	5
+WAFORM	dvèt	diveur	pres	5
+WAFORM	djans	aler	pres	3
+WAVERB	siervi	serve
+WAVERB	parvini	manage
+WAVERB	convini	suit
+WAVERB	riclôre	close
+WAVERB	covri	cover
+WAVERB	ploure	rain
+WAVERB	braire	cry out
+WAVERB	vicî	live
+WAVERB	sospirer	sigh
+WAVERB	sussiner	whisper
+WAVERB	achever	finish
+WAVERB	profiter	take advantage
+WAVERB	stitchî	stick
+WAVERB	balziner	hesitate
+WAVERB	tchicter	hesitate
+WAVERB	soner	ring
+WAVERB	acori	run up
+WAVERB	balancî	swing
+WAVERB	resserer	tighten
+WAVERB	continouwer	go on
+WAVERB	spiyî	smash
+WAVERB	dixhombrer	clear
+WAVERB	grûcî	whisper
+WAVERB	fé	make
+WAVERB	rindjî	put away
+WAVERB	dimorer	stay
+WAVERB	pårti	leave
+WAVERB	gougnî	knock
+WAVERB	houmer	sniff
+WAVERB	hôssî	shake
+WAWORD	pavmint	paving	n
+WAWORD	univiersité	university	n
+WAWORD	injenieur	engineer	n
+WAWORD	comaråde	comrade	n
+WAWORD	ebarcadere	landing stage	n
+WAWORD	nassale	rowing boat	n
+WAWORD	naçale	rowing boat	n
+WAWORD	tchvå	horse	n
+WAWORD	tchminêye	chimney	n
+WAWORD	garguete	throat	n
+WAWORD	sitoelete	little star	n
+WAWORD	djonnete	girl	n
+WAWORD	lecsion	lesson	n
+WAWORD	dizapî	disappointed	a
+WAWORD	setchmint	curtly	adv
+WAWORD	londjinnmint	slowly	adv
+WAWORD	brouxhirmint	roughly	adv
+WAWORD	droldimint	strangely	adv
+WAWORD	metodicmint	methodically	adv
+WAWORD	erva	and back	adv
+WAWORD	adram	skilful	a
+WAWORD	bref	in short	adv
+WAWORD	straegne	strict	a
+WAWORD	cwårea	pane	n
+WAWORD	xhinêye	grimace	n
+WAWORD	pena	wing	n
+WAWORD	cayet	object	n
+WAWORD	ombion	shadow	n
+WAWORD	hanete	nape of the neck	n
+WAWORD	tins	time	n
+WAWORD	sogne	fear	n
+WAWORD	veyåve	visible	a
+WAWORD	dizeutrin	upper	a
+WAWORD	dizeutrinne	upper	a
+WAWORD	amagnî	food	n
+WAWORD	lénçoû	sheet	n
+WAWORD	betråle	beet	n
+WAWORD	voye	road	n
+WAWORD	foû	out	adv
+WAWORD	racawaitant	scanning	v
+IDIOM	esse a craeye	be ajar
+IDIOM	esse d' accoird	agree
+IDIOM	esse d' acoird	agree
+WAPHRASE	saiss	you know	adv
+WAPHRASE	savoz	you know	adv
+WAPHRASE	d' abord	then	adv
+WAPHRASE	il est tins	it is time	adv
+WAPHRASE	il esteut tins	it was time	adv
+WAPHRASE	so ses betchetes	on tiptoe	adv
+WAPHRASE	so l' betchete des pîs	on tiptoe	adv
+WAPHRASE	d' amon	from	prep
+WAPHRASE	todi pus foirt	louder and louder	adv
+WAPHRASE	todi pus	more and more	adv
+WAPHRASE	deus troes	two or three	det
+WAPHRASE	djus d' shofla	out of breath	adv
+WAPHRASE	ene mis	enemy	n
+WAPHRASE	l' ene mis	the enemy	n
+WAPHRASE	les ene mis	the enemies	n
+WAPHRASE	eures et dmeye	and a half hours	adv
+WAPHRASE	prumî minisse	prime minister	n
+WAPHRASE	bén assez	quite enough	adv
+WAPHRASE	motoit bén	perhaps	adv
+WAPHRASE	so on pîd	on one foot	adv
+WAPHRASE	e scole	at school	adv
+WAPHRASE	a scole	to school	adv
+WAPHRASE	al scole	at school	adv
+WAPHRASE	et tot	and all	adv
+WAPHRASE	et ddja	and already	adv
+WAPHRASE	tot çki	everything that	det
+WAPHRASE	nén pus	no more	adv
+WAPHRASE	pupont di	no more	det
+WAPHRASE	pupont d'	no more	det
+WAPHRASE	å matén å	in the morning	adv
+WAPHRASE	po do vraiy	for real	adv
+WAPHRASE	al vude	empty	adv
+WAPHRASE	po vni	to come	adv
+WAPHRASE	a l' avni	in future	adv
+WAPHRASE	po tchaeke	for each	det
+WAPHRASE	so-ç' trevén la	meanwhile	adv
+WAPHRASE	li pus sovint	most often	adv
+WAPHRASE	l' pus sovint	most often	adv
+WAPHRASE	come todi	as always	adv
+WAPHRASE	come di djusse	of course	adv
+WAPHRASE	come dit l' ôte	as they say	adv
+WAPHRASE	al dilongue	continually	adv
+WAFORM	åyoz	aveur	pres	4
+WAFORM	eyoz	aveur	pres	4
+WAFORM	åyîz	aveur	pres	4
+WAFORM	eyîz	aveur	pres	4
+WAFORM	soeyoz	esse	pres	4
+WAFORM	soyoz	esse	pres	4
+WAFORM	soeye	esse	subj	2
+WAFORM	soeyanxhe	esse	subj	3
+WAFORM	dimerez	dimorer	pres	4
+WAFORM	dmerez	dimorer	pres	4
+WAFORM	erirè	eraler	fut	0
+WAFORM	eva	endaler	pres	2
+WAFORM	alîz	aler	impf	4
+WAFORM	continowe	continouwer	pres	2
+WAFORM	esplicrè	espliker	fut	2
+WAFORM	fuxhe	esse	subj	2
+WAFORM	fouxhe	esse	subj	2
+WAFORM	fote	foute	pres	2
+WAVERB	espliker	explain
+WAVERB	danser	dance
+WAVERB	solever	lift
+WAVERB	dmefyî	beware
+WAVERB	foumî	smoke
+WAVERB	travayî	work
+WAVERB	rascompyî	curl up
+WAVERB	crôler	curl
+WAVERB	tanfler	pant
+WAVERB	clatchî	clatter
+WAVERB	motixhî	flinch
+WAVERB	aprepyî	approach
+WAVERB	atôchî	address
+WAVERB	siclamer	exclaim
+WAVERB	passer	pass
+WAVERB	taper	throw
+WAVERB	serer	close
+WAVERB	rideure	slide
+WAWORD	tchvås	horses	n
+WAWORD	menir	gentleman	n
+WAWORD	pavêye	flagstone	n
+WAWORD	hatrea	neck	n
+WAWORD	nuk	knot	n
+WAWORD	pelêye	scrawny	a
+WAWORD	crou	damp	a
+WAWORD	ståmusse	taken aback	a
+WAWORD	croejhea	crossroads	n
+WAWORD	gridjete	slope	n
+WAWORD	ahesse	piece of furniture	n
+WAWORD	tiyou	lime tree	n
+WAWORD	meskene	maid	n
+WAWORD	totafwait	everything	pron
+WAWORD	målåjhey	difficult	a
+WAWORD	åjhey	easy	a
+WAWORD	mvé	kid	n
+WAWORD	posse	post	n
+WAWORD	shofla	breath	n
+WAWORD	comere	woman	n
+WAWORD	forire	edge	n
+WAWORD	minisse	minister	n
+WAWORD	redjimint	regiment	n
+WAWORD	nos-ôtes	we	pron
+WAWORD	vos-ôtes	you	pron
+WAWORD	zels-ôtes	they	pron
+WAWORD	bouf	bang	adv
+WAWORD	na	na	adv
+IDIOM	ratinde après	wait for
+IDIOM	cweri après	look for
+IDIOM	cachî après	look for
+IDIOM	taper ene ouy	have a look
+IDIOM	taper on ouy	have a look
+IDIOM	fé etinde	make heard
+IDIOM	aveur inveye di	want to
+IDIOM	aveur inveye do	want to
+IDIOM	fé setch	be dry
+IDIOM	fé di si	pretend
+WAPHRASE	tot bas	in a low voice	adv
+WAPHRASE	tot hôt	out loud	adv
+WAPHRASE	tot etir	entirely	adv
+WAPHRASE	di l' après-nonne	in the afternoon	adv
+WAPHRASE	l' après-nonne	in the afternoon	adv
+WAPHRASE	so l' côp	at once	adv
+WAPHRASE	pårlant d'	speaking of	prep
+WAPHRASE	sol droete	on the right	adv
+WAPHRASE	sol hintche	on the left	adv
+WAPHRASE	sol gåtche	on the left	adv
+WAPHRASE	al droete	to the right	adv
+WAPHRASE	al hintche	to the left	adv
+WAPHRASE	bén seur ki	of course	adv
+WAPHRASE	motoit ki	perhaps	adv
+WAPHRASE	seur ki	surely	adv
+WAPHRASE	seurmint ki	surely	adv
+WAPHRASE	fåt-st i dire	you might say	adv
+WAPHRASE	po-z eraler	to go home	adv
+WAREFL	griper	climb
+WAREFL	fé	make oneself
+WAREFL	fåleur	have to
+WAREFL	ravizer	look alike
+WAREFL	loukî	look at each other
+WAREFL	riwaitî	look at each other
+WAREFL	dismete	give up
+WAREFL	sicheure	shake oneself
+WAREFL	sawî	be silent
+WAREFL	taper	throw oneself
+WAREFL	saetchî	move
+WAREFL	trover	be
+WAREFL	mete	begin
+WAREFL	distinde	go out
+WAREFL	bouter	start
+WAREFL	stårer	sprawl
+WAREFL	elever	rise
+WAREFL	drovi	open
+WAREFL	resserer	close up
+WAREFL	rasserer	settle down
+WAREFL	rassîr	sit down again
+WAREFL	rashir	sit down again
+WAREFL	rastamper	get up again
+WAFORM	ass	aveur	pres	1
+WAFORM	åss	aveur	pres	1
+WAFORM	sés	saveur	pres	1
+WAFORM	vous	voleur	pres	1
+WAFORM	pous	poleur	pres	1
+WAVERB	rasserer	settle
+WAVERB	ridischinde	go down again
+WAVERB	raviser	look like
+WAVERB	alouwer	use up
+WAVERB	hiner	throw
+WAVERB	rariver	come back
+WAVERB	rastamper	stand up again
+WAVERB	mostrer	show
+WAVERB	piker	sting
+WAVERB	grawyî	scratch
+WAVERB	lomer	call
+WAWORD	stofé	cheese	n
+WAWORD	hådes	clothes	n
+WAWORD	dresse	dresser	n
+WAWORD	banse	basket	n
+WAWORD	cawêye	tail	n
+WAWORD	messe	mass	n
+WAWORD	dîmegne	Sunday	n
+WAWORD	dimegne	Sunday	n
+WAWORD	massale	cheek	n
+WAWORD	mashale	cheek	n
+WAWORD	agayon	device	n
+WAWORD	vwè	voice	n
+WAWORD	cigåre	cigar	n
+WAWORD	creyince	belief	n
+WAWORD	frumjhon	shiver	n
+WAWORD	consecant	important	a
+WAWORD	libe	free	a
+WAWORD	contråve	contrary	a
+WAWORD	sovnance	memory	n
+WAWORD	trûte	trout	n
+WAWORD	må	badly	adv
+WAWORD	må	ill	n
+WAWORD	avårla	around there	adv
+WAWORD	nouv	nine	n
+IDIOM	fé ene clignete	wink
+IDIOM	prinde froed	catch cold
+IDIOM	prinde asteme a	pay attention to
+IDIOM	esse da	belong to
+WAPHRASE	di l' ôte costé	on the other side	adv
+WAPHRASE	pol prumî côp	for the first time	adv
+WAPHRASE	pol prumire feye	for the first time	adv
+WAPHRASE	nén dandjî	no need	adv
+WAPHRASE	pus rén	nothing more	n
+WAPHRASE	taiss k' oyi	of course	adv
+WAPHRASE	tot costé	everywhere	adv
+WAPHRASE	mwints côps	many times	adv
+WAPHRASE	bén rade	soon	adv
+WAPHRASE	åreut-st on dit	it seemed	adv
+WAPHRASE	a l' avance	in advance	adv
+WAPHRASE	n-on l' ôte	each other	adv
+WAPHRASE	disconte di n-on l' ôte	against each other	adv
+WAPHRASE	tot fwait	quite	adv
+WAPHRASE	metans	let's say	adv
+WAFORM	sepaxhe	saveur	subj	2
+WAFORM	pudrîz	prinde	cond	4
+WAFORM	pudreut	prinde	cond	2
+WAFORM	purdrè	prinde	fut	2
+WAFORM	purdrîz	prinde	cond	4
+WAFORM	tome	toumer	pres	2
+WAFORM	tome	toumer	pres	0
+WAWORD	coxhe	branch	n
+WAWORD	clignete	wink	n
+WAWORD	xhilete	little bell	n
+WAWORD	valet	lad	n
+WAWORD	binåjhté	happiness	n
+WAWORD	lontins	for a long time	adv
+WAWORD	vaila	over there	adv
+WAWORD	ådjourdu	today	adv
+WAWORD	mantche	handle	n
+WAWORD	mwint	many	a
+WAWORD	lijhaedje	reading	n
+WAWORD	poussire	dust	n
+WAWORD	poûssire	dust	n
+WAWORD	sûti	clever	a
+WAWORD	vude	empty	a
+WAWORD	oneur	honour	n
+IDIOM	fé cwite di	get rid of
+IDIOM	fé cwite d'	get rid of
+IDIOM	fé sene	signal to
+IDIOM	esse cwite di	be rid of
+IDIOM	fé cwite do	get rid of
+WAPHRASE	po do bon	really	adv
+WAPHRASE	do bon	for real	adv
+WAPHRASE	c' est do bon	it's true	adv
+WAPHRASE	da minne	mine	n
+WAPHRASE	da tinne	yours	n
+WAPHRASE	kéke påt	somewhere	adv
+WAPHRASE	nole påt	nowhere	adv
+WAPHRASE	ôte påt	elsewhere	adv
+WAPHRASE	si feme	his wife	n
+WAPHRASE	s' feme	his wife	n
+WAPHRASE	m' feme	my wife	n
+WAPHRASE	mi feme	my wife	n
+WAPHRASE	grand bi	penny-farthing	n
+WAPHRASE	s' apinse a	according to	prep
+WAPHRASE	s' apinse	according to	prep
+WAPHRASE	si apinse	according to	prep
+WAPHRASE	i va gn awè	there will be	adv
+WAPHRASE	i doet gn awè	there must be	adv
+WAPHRASE	ca bén ki	although	conj
+WAPHRASE	ca bén k'	although	conj
+WAPHRASE	la dvins	in there	adv
+WAPHRASE	li dvant	the front	n
+WAPHRASE	l' dvant	the front	n
+WAPHRASE	li drî	the back	n
+WAPHRASE	l' drî	the back	n
+WAPHRASE	å drî di	behind	prep
+WAPHRASE	å drî	behind	prep
+WAPHRASE	å dvant di	in front of	prep
+WAPHRASE	å dvant	in front of	prep
+WAPHRASE	sins moti	without a word	adv
+WAPHRASE	sins rén dire	without a word	adv
+WAPHRASE	co sacwants	a few more	det
+WAPHRASE	d' adram	properly	adv
+WAPHRASE	i n' est nén kestion di	it is out of the question to	adv
+WAPHRASE	i n' est nén kestion do	it is out of the question to	adv
+WAPHRASE	tote seule	alone	adv
+WAPHRASE	å pus sovint	most often	adv
+WAFORM	tchair	tchaire	inf	-1
+WAFORM	vierî	vey	cond	4
+WAFORM	viereut	vey	cond	2
+WAFORM	etindrîz	etinde	cond	4
+WAFORM	waitiz	waitî	pres	4
+WAFORM	waitîz	waitî	pres	4
+WAWORD	fi	son	n
+WAWORD	fis	wire	n
+WAWORD	drî	behind	prep
+WAWORD	dvant	before	prep
+WAWORD	poite	door	n
+WAWORD	facteur	postman	n
+WAWORD	bezaece	bag	n
+WAWORD	rixhot	stream	n
+WAWORD	flotche	bow	n
+WAWORD	inmi	enemy	n
+WAWORD	moti	word	n
+WAWORD	grosse	big	a
+WAWORD	grossès	big	a
+WAWORD	gré	step	n
+WAWORD	frisse	cool	a
+WAWORD	manike	handle	n
+WAWORD	saeyea	pail	n
+WAWORD	franc	franc	n
+WAWORD	saetchot	bag	n
+WAWORD	pene	pen	n
+WAWORD	bijhe	north	n
+WAWORD	doûcmint	slowly	adv
+WAWORD	ciete	certainly	adv
+WAWORD	ciète	certainly	adv
+WAWORD	kélès	what	det
+WAWORD	posti	porch	n
+WAWORD	gayole	cage	n
+WAWORD	loukeure	gaze	n
+WAWORD	atelêye	team	n
+WAWORD	tchår	wagon	n
+WAWORD	cladjot	reed	n
+WAWORD	saye	trial	n
+WAWORD	laecea	milk	n
+WAWORD	portant	yet	adv
+WAWORD	ewaeré	dazed	a
+WAVERB	risker	risk
+WAVERB	taire	be silent
+WAVERB	vudî	empty
+WAVERB	esprinde	catch fire
+WAVERB	rassaetchî	pull back
+WAVERB	prezinter	introduce
+WAVERB	rclaper	slam
+WAVERB	riclaper	slam
+WAVERB	manker	miss
+WAVERB	hoûter	listen to
+WAPHRASE	estô d'	instead of	prep
+WAPHRASE	estô di	instead of	prep
+WAPHRASE	estô ki	instead of	prep
+WAFORM	compurdant	comprinde	ger	-1
+WAFORM	apurdant	aprinde	ger	-1
+WAFORM	rpurdant	riprinde	ger	-1
+WAWORD	stratedjeye	strategy	n
+WAWORD	reyusse	dumbfounded	a
+WAPHRASE	comint i va	how are you	adv
+WAPHRASE	comint ç' ki ça va	how are things	adv
+WAPHRASE	comint ça va	how are you	adv
+WAPHRASE	merci bråmint des côps	thank you very much	adv
+WAPHRASE	merci bråmint	thank you very much	adv
+WAPHRASE	disk' a rvey	goodbye	adv
+WAPHRASE	a rvey	goodbye	adv
+WAPHRASE	bon djoû	good day	adv
+WAPHRASE	bone nute	good night	adv
+WAPHRASE	boune nute	good night	adv
+WAWORD	cwårs	money	n
+WAFORM	voye	aler	subj	0
+WAFORM	voye	aler	subj	2
+WAFORM	våye	aler	subj	0
+WAFORM	våye	aler	subj	2
+WAWORD	cou	bottom	n
+#
+# ── learned from Le Petit Prince / Li Ptit Prince (L. Hendschel, 2000), training rows of ptitprince.tsv (2.3) ──
+# ENPHRASE  english  walloon     a whole short sentence (lower case, no punctuation)
+ENPHRASE	yes	oyi
+ENPHRASE	no	neni
+ENPHRASE	good morning	bondjoû
+ENPHRASE	good evening	boune nute
+ENPHRASE	good night	boune nute
+ENPHRASE	goodbye	adiè
+ENPHRASE	of course	oyi, ça
+ENPHRASE	what	di cwè
+ENPHRASE	why	pocwè
+ENPHRASE	nothing	rén
+ENPHRASE	oh	ô
+ENPHRASE	ah	â
+ENPHRASE	please	si vs plait
+ENPHRASE	i beg your pardon	dji vos dmande escuze
+ENPHRASE	that's possible	ça s' pout bén
+ENPHRASE	that is possible	ça s' pout bén
+ENPHRASE	that's all	c' est tot
+ENPHRASE	is that all	c' est tot
+ENPHRASE	it doesn't matter	gn a rén avou ça
+ENPHRASE	it does not matter	gn a rén avou ça
+ENPHRASE	you never know	sét on måy
+ENPHRASE	what do you mean	cwè çki vos voloz dire
+ENPHRASE	that's right	c' est djusse
+ENPHRASE	who are you	kî estoz
+ENPHRASE	why is that	douvént don
+ENPHRASE	what for	po cwè fé
+ENPHRASE	let's go	alans
+ENPHRASE	come on	alez
+ENPHRASE	indeed	come d' efet
+ENPHRASE	exactly	tot djustumint
+ENPHRASE	once more	eco on côp
+WAFORM	derit	dire	past	2
+WAFORM	deri	dire	past	0
+WAFORM	dijha	dire	past	2
+WAFORM	djha	dire	past	2
+WAFORM	djhît	dire	past	5
+WAFORM	fijha	fé	past	2
+WAFORM	fjha	fé	past	2
+WAFORM	rfijha	rifé	past	0
+WAFORM	veya	vey	past	2
+WAFORM	rveya	rivey	past	2
+WAFORM	purda	prinde	past	2
+WAFORM	rpurda	riprinde	past	2
+WAFORM	compurda	comprinde	past	2
+WAFORM	apurda	aprinde	past	2
+WAFORM	fouri	esse	past	0
+WAFORM	fou	esse	past	0
+WAFORM	ourit	aveur	past	2
+WAFORM	ava	aveur	past	2
+WAFORM	ala	aler	past	2
+WAFORM	rala	raler	past	2
+WAFORM	sava	saveur	past	2
+WAFORM	poleva	poleur	past	2
+WAFORM	dva	diveur	past	2
+WAFORM	vna	vini	past	2
+WAFORM	rivna	rivni	past	2
+WAFORM	avna	avni	past	2
+WAFORM	parvina	parvini	past	2
+WAFORM	tna	tini	past	2
+WAFORM	sovna	sovni	past	2
+WAFORM	meta	mete	past	2
+WAFORM	rmeta	rimete	past	2
+WAFORM	boeva	boere	past	2
+WAFORM	oya	ôre	past	2
+WAFORM	oyeut	ôre	impf	2
+WAFORM	cora	cori	past	2
+WAFORM	drova	drovi	past	2
+WAFORM	sinta	sinti	past	2
+WAFORM	ashida	ashir	past	2
+WAFORM	tchaiya	tchaire	past	2
+WAFORM	taijha	taire	past	2
+WAFORM	taijheut	taire	impf	2
+WAFORM	taijhèt	taire	pres	5
+WAFORM	riya	rire	past	2
+WAFORM	soriya	sorire	past	2
+WAFORM	scrija	sicrire	past	2
+WAFORM	distinda	distinde	past	2
+WAFORM	aporçuva	aporçure	past	2
+WAFORM	leya	leyî	past	2
+WAFORM	rotéve	roter	impf	2
+WAFORM	valeut	valeur	impf	2
+WAFORM	valént	valeur	impf	5
+WAFORM	valéve	valeur	impf	2
+WAFORM	sieve	siervi	pres	0
+WAFORM	siervèt	siervi	pres	5
+WAFORM	siervou	siervi	pp	-1
+WAFORM	siervoz	siervi	pres	4
+WAFORM	sierveut	siervi	impf	2
+WAFORM	faleut	fåleur	impf	2
+WAFORM	fåreut	fåleur	cond	2
+WAFORM	fala	fåleur	past	2
+WAFORM	provneut	provini	impf	2
+WAFORM	parvineut	parvini	impf	2
+WAFORM	parvineu	parvini	impf	0
+WAFORM	parvinèt	parvini	pres	5
+WAFORM	parvinoz	parvini	pres	4
+WAFORM	divnoz	divni	pres	4
+WAFORM	divént	divni	pres	2
+WAFORM	rdivna	ridivni	past	2
+WAFORM	sovneu	sovni	impf	0
+WAFORM	sovnèt	sovni	pres	5
+WAFORM	tineu	tini	impf	0
+WAFORM	tnoxhe	tini	subj	4
+WAFORM	discovrou	discovri	pp	-1
+WAFORM	discouve	discovri	pres	2
+WAFORM	discrovra	discovri	past	2
+WAFORM	cmande	kimander	pres	0
+WAFORM	purdoz	prinde	pres	4
+WAFORM	compudroz	comprinde	fut	4
+WAFORM	apudrè	aprinde	fut	0
+WAFORM	compurdèt	comprinde	pres	5
+WAFORM	apurdeu	aprinde	impf	0
+WAFORM	compurdeu	comprinde	impf	0
+WAFORM	veyèt	vey	pres	5
+WAFORM	voet	vey	pres	2
+WAFORM	dijheut	dire	impf	2
+WAFORM	dijheu	dire	impf	0
+WAFORM	porshuveut	porshure	impf	2
+WAFORM	porshuvèt	porshure	pres	5
+WAFORM	cweréve	cweri	impf	2
+WAFORM	cwerèt	cweri	pres	5
+WAFORM	reyrè	rire	fut	0
+WAFORM	reyrént	rire	cond	5
+WAFORM	reyèt	rire	pres	5
+WAFORM	riyèt	rire	pres	5
+WAFORM	reye	rire	pres	2
+WAFORM	reyaxhe	rire	subj	2
+WAFORM	voye	aler	subj	2
+WAFORM	soeyexhe	esse	subj	5
+WAFORM	soeyoxhe	esse	subj	4
+WAFORM	seront	esse	fut	5
+WAFORM	stuxhe	esse	subj	2
+WAFORM	savu	saveur	inf	-1
+WAFORM	avu	aveur	inf	-1
+WAFORM	avu	aveur	pp	-1
+WAFORM	savou	saveur	pp	-1
+WAFORM	sét	saveur	pres	2
+WAFORM	sé	saveur	pres	0
+WAFORM	savoz	saveur	pres	4
+WAFORM	savèt	saveur	pres	5
+WAFORM	dmorént	dimorer	impf	5
+WAFORM	avizèt	avizer	pres	5
+WAFORM	oizreut	oizeur	cond	2
+WAFORM	vénrè	vini	fut	2
+WAFORM	rvénroz	rivni	fut	4
+WAFORM	cmincîve	kimincî	impf	2
+WAFORM	kiminçrè	kimincî	fut	0
+WAFORM	cminçrè	kimincî	fut	0
+WAFORM	deurrè	durer	fut	2
+WAFORM	deurront	durer	fut	5
+WAFORM	toûne	tourner	pres	2
+WAFORM	edoime	edoirmi	pres	2
+WAFORM	edoirmou	edoirmi	pp	-1
+WAFORM	edoirmeut	edoirmi	impf	2
+WAFORM	rexheut	rexhe	impf	2
+WAFORM	cnoxhe	kinoxhe	inf	-1
+WAFORM	schoûtaxhe	schoûter	subj	2
+WAFORM	mint	minti	pres	2
+WAFORM	croeront	croere	fut	5
+WAFORM	croe	croere	pres	0
+WAFORM	croeyèt	croere	pres	5
+WAFORM	sopoite	sipoirter	pres	0
+WAVERB	repeter	repeat
+WAVERB	dessiner	draw
+WAVERB	raloumer	light again
+WAVERB	råyî	pull up
+WAVERB	djiper	laugh
+WAVERB	haxhler	laugh
+WAVERB	dijerer	digest
+WAVERB	avaler	swallow
+WAVERB	discoraedjî	discourage
+WAVERB	motyî	speak
+WAVERB	rodji	blush
+WAVERB	båyî	yawn
+WAVERB	rodjixhî	blush
+WAVERB	aviser	see
+WAVERB	rilouker	look at
+WAVERB	rlouker	look at
+WAVERB	rwaitî	look at
+WAVERB	ravizer	look like
+WAVERB	rishonner	look like
+WAVERB	admirer	admire
+WAVERB	raiwer	water
+WAVERB	schover	sweep
+WAVERB	ramoner	sweep
+WAVERB	cachî	look for
+WAVERB	apontyî	prepare
+WAVERB	aprester	prepare
+WAVERB	fabriker	make
+WAVERB	ahessî	be useful to
+WAVERB	acmoide	tame
+WAVERB	acmoirder	tame
+WAVERB	discovri	discover
+WAVERB	avni	arrive
+WAVERB	sopoirter	tolerate
+WAVERB	sipoirter	tolerate
+WAVERB	sondjiner	daydream
+WAVERB	disrindjî	disturb
+WAVERB	ateler	tie up
+WAVERB	ehaler	take up room in
+WAVERB	djudjî	judge
+WAVERB	condanner	condemn
+WAVERB	govierner	govern
+WAVERB	porshure	pursue
+WAVERB	ridivni	become again
+WAVERB	rivey	see again
+WAVERB	raviker	wake up
+WAVERB	edoirmi	send to sleep
+WAVERB	abaxhî	lower
+WAVERB	rilever	raise
+WAVERB	soleva	lift
+WAVERB	porminer	carry about
+WAVERB	edvinter	invent
+WAVERB	distrure	destroy
+WAVERB	riconter	count again
+WAVERB	manaedjî	manage
+WAVERB	fjhî	do
+WAVERB	ricnoxhe	recognise
+WAVERB	rapåjhter	comfort
+WAVERB	tourminter	worry
+WAVERB	hosser	rock
+WAVERB	frumjhî	tremble
+WAVERB	triyaner	tremble
+WAVERB	rglati	shine
+WAVERB	lujhî	shine
+WAVERB	djonde	touch
+WAVERB	hagnî	bite
+WAVERB	touwer	kill
+WAVERB	stater	stop
+WAVERB	rotchî	reproach
+WAVERB	bistoker	give a present to
+WAVERB	provini	come from
+WAVERB	aprepî	come near
+WAVERB	rawårder	wait for
+WAVERB	grognî	grumble
+WAVERB	salouwer	greet
+WAVERB	consyî	advise
+WAVERB	spårgnî	save
+WAVERB	volå	fly
+WAVERB	disvizer	talk
+WAVERB	dvizer	talk
+WAREFL	sovni	remember
+WAREFL	taire	fall silent
+WAREFL	dimander	wonder
+WAREFL	coûtchî	set
+WAREFL	edoirmi	fall asleep
+WAREFL	rapåjhter	reassure himself
+WAREFL	anoyî	get bored
+WAREFL	aporçure	notice
+WAREFL	tourminter	worry
+WAREFL	rishonner	look alike
+WAREFL	ravizer	look alike
+WAREFL	trover	be
+WAREFL	passer	happen
+WAREFL	siervi	use
+WAWORD	planete	planet	n
+WAWORD	bole	planet	n
+WAWORD	puss	well	n
+WAWORD	rnåd	fox	n
+WAWORD	rinåd	fox	n
+WAWORD	bedot	sheep	n
+WAWORD	sitoele	star	n
+WAWORD	baobab	baobab	n
+WAWORD	volcan	volcano	n
+WAWORD	bowa	boa	n
+WAWORD	astéroyide	asteroid	n
+WAWORD	esplôrateur	explorer	n
+WAWORD	djeyografe	geographer	n
+WAWORD	djeyografeye	geography	n
+WAWORD	businessman	businessman	n
+WAWORD	esprindeu	lighter	n
+WAWORD	såvion	sand	n
+WAWORD	sudjet	subject	n
+WAWORD	secret	secret	n
+WAWORD	tonire	thunder	n
+WAWORD	florifouye	petal	n
+WAWORD	ermene	ermine	n
+WAWORD	monarke	monarch	n
+WAWORD	rapide	express train	n
+WAWORD	efoirt	effort	n
+WAWORD	astronome	astronomer	n
+WAWORD	téléscope	telescope	n
+WAWORD	palvole	butterfly	n
+WAWORD	påvion	butterfly	n
+WAWORD	kession	question	n
+WAWORD	kesse	question	n
+WAWORD	doûceu	gentleness	n
+WAWORD	doûceur	gentleness	n
+WAWORD	tchapurneye	bow	n
+WAWORD	ilea	island	n
+WAWORD	morålité	morals	n
+WAWORD	tchiveye	ankle	n
+WAWORD	aniversaire	anniversary	n
+WAWORD	mocwè	handkerchief	n
+WAWORD	caravane	caravan	n
+WAWORD	response	answer	n
+WAWORD	daegn	earth	n
+WAWORD	prodjet	plan	n
+WAWORD	poupene	doll	n
+WAWORD	univiers	universe	n
+WAWORD	oceyan	ocean	n
+WAWORD	cresse	mountain	n
+WAWORD	grandiveus	vain man	n
+WAWORD	sôleye	drunkard	n
+WAWORD	tchesseu	hunter	n
+WAWORD	muzea	muzzle	n
+WAWORD	troûle	pulley	n
+WAWORD	spene	thorn	n
+WAWORD	sipene	thorn	n
+WAWORD	grawe	claw	n
+WAWORD	tigue	tiger	n
+WAWORD	bouxhon	bush	n
+WAWORD	toetea	screen	n
+WAWORD	cabus	cabbage	n
+WAWORD	boulome	fellow	n
+WAWORD	imådje	drawing	n
+WAWORD	dessin	drawing	n
+WAWORD	rujhe	trouble	n
+WAWORD	vicaedje	life	n
+WAWORD	camaeråde	friend	n
+WAWORD	ôre	order	n
+WAWORD	trézôr	treasure	n
+WAWORD	frumint	wheat	n
+WAWORD	tchamp	field	n
+WAWORD	pwezon	poison	n
+WAWORD	djustice	justice	n
+WAWORD	dézert	desert	n
+WAWORD	sinteu	scent	n
+WAWORD	rotche	rock	n
+WAWORD	voyaedjeu	traveller	n
+WAWORD	roufion	boy	n
+WAWORD	loyén	tie	n
+WAWORD	payis	country	n
+WAWORD	coleur	colour	n
+WAWORD	båymint	yawn	n
+WAWORD	pinsêye	thought	n
+WAWORD	responsåbe	responsible	a
+WAWORD	raizonåbe	reasonable	a
+WAWORD	cloyou	closed	a
+WAWORD	sérieus	serious	a
+WAWORD	efémere	ephemeral	a
+WAWORD	merviyeus	wonderful	a
+WAWORD	grandissime	magnificent	a
+WAWORD	ahonti	ashamed	a
+WAWORD	disbåtchî	sad	a
+WAWORD	disbåtchant	sad	a
+WAWORD	poenneus	sad	a
+WAWORD	absolou	absolute	a
+WAWORD	absurde	absurd	a
+WAWORD	madjestiveus	majestic	a
+WAWORD	djinné	embarrassed	a
+WAWORD	ewaerant	extraordinary	a
+WAWORD	tchôt	small	a
+WAWORD	tchote	small	a
+WAWORD	tchotes	small	a
+WAWORD	cazuwél	fragile	a
+WAWORD	ureus	happy	a
+WAWORD	målureus	unhappy	a
+WAWORD	nozé	pretty	a
+WAWORD	teribe	terrible	a
+WAWORD	vicant	active	a
+WAWORD	indjusse	unfair	a
+WAWORD	pareye	similar	a
+WAWORD	complicé	complicated	a
+WAWORD	fayé	poor	a
+WAWORD	mierseu	alone	a
+WAWORD	sbaré	surprised	a
+WAWORD	sibaré	surprised	a
+WAWORD	peté	astounded	a
+WAWORD	eyet	and	conj
+WAWORD	drola	there	adv
+WAWORD	simplumint	simply	adv
+WAWORD	djolimint	prettily	adv
+WAWORD	pontieuzmint	promptly	adv
+WAWORD	platezak	abruptly	adv
+WAWORD	télfeye	perhaps	adv
+WAWORD	dandjureus	no doubt	adv
+WAWORD	målureuzmint	unfortunately	adv
+WAWORD	abeymint	quickly	adv
+WAWORD	douvént	why	adv
+WAWORD	kimint	how	adv
+WAWORD	dissu	on	prep
+WAWORD	tafwaitmint	completely	adv
+WAWORD	paret	you see	adv
+WAWORD	jamwais	never	adv
+WAWORD	endon	isn't it	adv
+WAWORD	oudôbén	or else	conj
+WAWORD	anfin	well	adv
+WAWORD	dwai	isn't it	adv
+WAWORD	siya	yes	adv
+WAPHRASE	pasmint d' tins	pastime	n
+WAPHRASE	corant d' air	draught	n
+WAPHRASE	coûtchî d' solea	sunset	n
+WAPHRASE	ouys	eyes	npl
+WAPHRASE	ôres	orders	npl
+WAPHRASE	solea djus	sunset	n
+WAPHRASE	grande djin	grown-up	n
+WAPHRASE	grandès djins	grown-ups	npl
+WAPHRASE	esprindeu d' lampes	lamplighter	n
+WAPHRASE	esprindeus d' lampes	lamplighters	npl
+WAPHRASE	ovrî ås aweyes	switchman	n
+WAPHRASE	oyi ça	of course	adv
+WAPHRASE	c' est bén seur	of course	adv
+WAPHRASE	çou ki conte po do bon	what really matters	n
+WAPHRASE	di d' lon	from afar	adv
+WAPHRASE	dins lu minme	to himself	adv
+WAPHRASE	dins ouve	to himself	adv
+WAPHRASE	al pikete do djoû	at daybreak	adv
+WAPHRASE	coûtchîs d' solea	sunsets	npl
+WAPHRASE	soleas djus	sunsets	npl
+WAPHRASE	des côps k' i gn a	sometimes	adv
+WAPHRASE	des feyes k' i gn a	sometimes	adv
+WAPHRASE	dvant waire	soon	adv
+WAPHRASE	pôle nôrd	North Pole	n
+WAPHRASE	pôle sud	South Pole	n
+WAPHRASE	å dzeu di tot	above all	adv
+WAPHRASE	mågré ça	however	adv
+WAPHRASE	mågré tot	however	adv
+WAPHRASE	eco ene feye	once more	adv
+WAPHRASE	tins di	during	prep
+WAPHRASE	p' l' amoû di	because of	prep
+WAPHRASE	p' l' amoû del	because of the	adv
+WAPHRASE	po l' amoû di	because of	prep
+WAPHRASE	di tote si veye	in his whole life	adv
+WAPHRASE	del nute	at night	adv
+WAPHRASE	dimwin al nute	tomorrow evening	adv
+WAPHRASE	totes les samwinnes	every week	adv
+WAPHRASE	totes les munutes	every minute	adv
+WAPHRASE	di rén du tout	of no account at all	adv
+WAPHRASE	foirt lon	very far	adv
+WAPHRASE	waire di plaece	little room	n
+WAPHRASE	n' a waire di	has little	adv
+WAPHRASE	rén do monde	anything	n
+WAPHRASE	po vey	just in case	adv
+WAPHRASE	al boune	true	a
+WAPHRASE	l' vraiy	true	a
+WAPHRASE	li vraiy	true	a
+WAPHRASE	so tote li bole	on the whole Earth	adv
+WAPHRASE	ene sakî di sérieus	a serious person	n
+WAPHRASE	foirt bén	very well	adv
+WAPHRASE	å monde	in the world	adv
+WAPHRASE	do monde	in the world	adv
+WAPHRASE	då monde	in the world	adv
+ENPICK	n	geographer	djeyografe	m
+ENPICK	n	lamplighter	esprindeu d' lampes	m
+ENPICK	n	grown-up	grande djin	f
+ENPICK	n	baobab	baobab	m
+ENPICK	n	boa	bowa	m
+ENPICK	n	volcano	volcan	m
+ENPICK	n	asteroid	astéroyide	m
+ENPICK	n	explorer	esplôrateur	m
+ENPICK	n	switchman	ovrî ås aweyes	m
+ENPICK	n	businessman	businessman	m
+ENPICK	n	sunset	solea djus	m
+ENPICK	n	astronomer	astronome	m
+ENPICK	n	telescope	téléscope	m
+ENPICK	n	petal	florifouye	f
+ENPICK	n	ermine	ermene	f
+ENPICK	n	monarch	monarke	m
+ENPICK	n	inquiry	rcweraedje	m
+ENPICK	n	ocean	oceyan	m
+ENPICK	n	tiger	tigue	m
+ENPICK	n	sahara	Sahara	m
+ENPICK	n	sprig	brokete	f
+ENPICK	n	daybreak	pikete do djoû	f
+ENPICK	n	handkerchief	mocwè	m
+ENPICK	n	rite	rite	m
+ENPICK	n	twilight	anuti	f
+ENPICK	n	armour	årmeure	f
+ENPICK	n	sand	såvion	m
+ENPICK	n	universe	univiers	m
+ENPICK	a	ephemeral	efémere	a
+ENPICK	n	caravan	caravane	f
+ENPICK	n	anniversary	aniversaire	m
+ENPICK	n	lamp	lampe	f
+ENPICK	n	muzzle	muzea	m
+ENPICK	n	scarf	noret	m
+ENPICK	n	claw	grawe	f
+ENPICK	n	thorn	sipene	f
+ENPICK	n	draught	corant d' air	m
+ENPICK	n	screen	toetea	m
+ENPICK	n	hunter	tchesseu	m
+ENPICK	n	planet	planete	f
+ENPICK	n	sheep	bedot	m
+ENPICK	n	fox	rnåd	m
+ENPICK	n	flower	fleur	f
+ENPICK	n	drunkard	sôleye	f
+ENPICK	n	well	puss	m
+ENPICK	a	reasonable	raizonåbe	a
+ENPICK	a	extinct	moirt	a
+ENPICK	a	golden	doré	a
+ENPICK	a	glad	binåjhe	a
+ENPICK	a	serious	sérieus	a
+ENPICK	a	important	consecant	a
+ENPICK	a	sad	disbåtchî	a
+ENPICK	a	vain	grandiveus	a
+ENPICK	a	majestic	madjestiveus	a
+ENPICK	a	absolute	absolou	a
+ENPICK	a	absurd	absurde	a
+ENPICK	a	mysterious	mistérieus	a
+ENPICK	a	invisible	k' on n' voet nén	a
+ENPICK	a	surprised	sbaré	a
+ENPICK	a	astounded	peté	a
+ENPICK	a	ashamed	ahonti	a
+ENPICK	a	wonderful	merviyeus	a
+ENPICK	a	responsible	responsåbe	a
+ENPICK	a	difficult	målåjhey	a
+ENPICK	a	unhappy	målureus	a
+ENPICK	a	fragile	cazuwél	a
+ENPICK	a	ridiculous	biesse	a
+ENPICK	a	alone	mierseu	a
+ENPICK	a	tiny	tchôt	a
+ENPICK	a	dangerous	dandjureus	a
+ENPICK	a	little	ptit	a
+ENPICK	a	funny	drole	a
+ENPICK	a	strange	drole	a
+ENVERB	tame	acmoide
+ENVERB	yawn	båyî
+ENVERB	blush	rodji
+ENVERB	cry	tchoûler
+ENVERB	light	esprinde
+ENVERB	put out	distinde
+ENVERB	sweep	schover
+ENVERB	water	raiwer
+ENVERB	look like	ravizer
+ENVERB	look for	cachî après
+ENVERB	admire	admirer
+ENVERB	hunt	tchessî
+ENVERB	repeat	repeter
+ENVERB	forget	rovyî
+ENVERB	reign over	esse rwè di
+ENVERB	own	aveur da lu
+ENVERB	wonder	si dmander
+ENVERB	fall asleep	s' edoirmi
+ENVERB	go to sleep	aler coûtchî
+ENVERB	judge	djudjî
+ENVERB	swallow	avaler
+ENVERB	tolerate	sopoirter
+ENVERB	travel	voyaedjî
+ENVERB	cough	tossî
+ENVERB	obey	schoûter
+ENVERB	discover	discovri
+ENVERB	change	candjî
+ENVERB	hesitate	balziner
+ENVERB	order	kimander
+ENVERB	clap	clatchî
+ENVERB	worry	si tourminter
+ENVERB	speak	djåzer
+ENVERB	last	durer
+ENVERB	shine	rglati
+ENVERB	raise	lever
+ENVERB	write down	sicrire
+ENVERB	manage	parvini
+ENVERB	comfort	rapåjhter
+ENVERB	greet	salouwer
+ENVERB	disturb	disrindjî
+ENIRR	wove	woven	weave
+ENFUNC	carefully	comifåt
+ENFUNC	gently	doûçmint
+ENFUNC	softly	doûçmint
+ENFUNC	simply	simplumint
+ENFUNC	politely	polimint
+ENFUNC	abruptly	platezak
+ENFUNC	somewhere	ene sadju
+ENFUNC	everywhere	tot costé
+ENFUNC	anywhere	tot costé
+ENFUNC	unfortunately	målureuzmint
+ENFUNC	away	evoye
+ENFUNC	suddenly	tot d' on côp
+ENFUNC	firmly	sins balziner
+ENFUNC	either	nerén
+ENFUNC	yourself	vos minme
+ENFUNC	himself	lu minme
+ENFUNC	myself	mi minme
+ENFUNC	themselves	zels minmes
+ENFUNC	everybody	tot l' monde
+ENFUNC	gravely	tot sérieus
+ENFUNC	however	portant
+ENFUNC	forever	po tofer
+WAFORM	acmoirdou	acmoide	pp	-1
+WAFORM	acmoirdoz	acmoide	pres	4
+WAFORM	acmoirdaxhe	acmoide	subj	2
+WAFORM	acmoirda	acmoide	past	2
+WAFORM	croeyou	croere	pp	-1
+WAFORM	fijhèt	fé	pres	5
+WAFORM	aporçû	aporçure	pp	-1
+WAFORM	compudrè	comprinde	fut	2
+WAFORM	distindrént	distinde	cond	5
+WAFORM	dispiete	dispierter	pres	0
+WAFORM	scrî	sicrire	pres	0
+WAFORM	doirmet	doirmi	pres	5
+WAFORM	sievrè	siervi	fut	2
+WAWORD	mile	mile	n
+WAWORD	hem	hem	interj
+WAWORD	acdicion	addition	n
+WAWORD	avinteure	adventure	n
+WAWORD	passaedjî	passenger	n
+WAWORD	ambassadeur	ambassador	n
+WAWORD	madjesté	majesty	n
+WAWORD	imådjinåcion	imagination	n
+WAWORD	admirateur	admirer	n
+WAWORD	håhås	exclamations	n
+WAWORD	shijhinme	sixth	a
+WAWORD	setinme	seventh	a
+WAWORD	cénkinme	fifth	a
+WAWORD	cwatrinme	fourth	a
+WAWORD	sicrans	tired	a
+WAWORD	peur	pure	a
+WAWORD	betchou	pointed	a
+WAWORD	turk	Turkish	a
+WAWORD	meyeuse	better	a
+WAWORD	ognesse	honest	a
+WAWORD	sinon	otherwise	adv
+WAWORD	cwè	what	pron
+WAPHRASE	avår ci	this way	adv
+WAPHRASE	ene sadju	somewhere	adv
+WAPHRASE	ene sawice	somewhere	adv
+WAPHRASE	an rac	broken down	adv
+WAPHRASE	tot avå l' monde	all over the world	adv
+WAPHRASE	kimint çki	how	conj
+WAPHRASE	si dispiete	wakes up	v
+WAPHRASE	eyu çk'	where	conj
+WAPHRASE	foirt bea	very beautiful	a
+WAPHRASE	di cwè	what	pron
+WAPHRASE	pont d' avance	no use	n
+WAPHRASE	n' impôrte li ké	any	adj
+ENPICK	n	echo	response	f
+ENPICK	n	hen	poye	f
+ENPICK	n	drawing	imådje	f
+ENPICK	n	seed	grinne	f
+ENPICK	n	room	plaece	f
+ENPICK	n	shell	schoice	f
+ENPICK	n	bush	bouxhon	m
